@@ -1,0 +1,117 @@
+{
+  "identity": {
+    "human_revision": "78697007cfa5f77aae5d3b9fcedfac3169f84fb6",
+    "validation_split_sha256": "51c79caa343c7c20f00345f8b9dd65a772fae615958ed0633353e900e3dfb476",
+    "supervised_weights_sha256": "29e4849c7c5e3ecc2f2f4f1cb262d3dd45a9cc363d9027ca4e304358c5de5a65"
+  },
+  "score_threshold": 0.55,
+  "nms_iou": 0.5,
+  "match_iou": 0.5,
+  "runs": {
+    "supervised": {
+      "mAP": 0.5105132387580957,
+      "AP50": 0.7310073389194857,
+      "AP_by_type": {
+        "handwritten": 0.5543450536218755,
+        "printed": 0.1395744746888482,
+        "formula": 0.5004444539113969,
+        "table": 0.6075851225338603,
+        "annotation": 0.3100484845072733,
+        "image": 0.6724861711523266,
+        "graph": 0.7891089108910891
+      },
+      "checkpoint": "models/rf-small-refined/best",
+      "eligible_lines": 2076,
+      "predicted_lines": 2063,
+      "matched_lines": 1862,
+      "tight_matches": 1402,
+      "handwritten_coverage": 0.896917148362235,
+      "unmatched_predictions": 201,
+      "missed_lines": 214
+    },
+    "silver": {
+      "mAP": 0.44476721281465526,
+      "AP50": 0.7048445317096924,
+      "AP_by_type": {
+        "handwritten": 0.4779404771362316,
+        "printed": 0.13237466603803233,
+        "formula": 0.47490273735609234,
+        "table": 0.5245548375592276,
+        "annotation": 0.30834726911914506,
+        "image": 0.640853371051391,
+        "graph": 0.5543971314424675
+      },
+      "checkpoint": "models/rf-small-silver/best",
+      "eligible_lines": 2076,
+      "predicted_lines": 2164,
+      "matched_lines": 1893,
+      "tight_matches": 1178,
+      "handwritten_coverage": 0.911849710982659,
+      "unmatched_predictions": 271,
+      "missed_lines": 183
+    },
+    "human75-silver25": {
+      "mAP": 0.5180141771279945,
+      "AP50": 0.7459736647039243,
+      "AP_by_type": {
+        "handwritten": 0.5614549654929469,
+        "printed": 0.1410795826346205,
+        "formula": 0.5264787609192567,
+        "table": 0.6884867570917703,
+        "annotation": 0.3079174203674015,
+        "image": 0.6225739426088873,
+        "graph": 0.7781078107810782
+      },
+      "checkpoint": "models/rf-small-mixed/human75-silver25/best",
+      "eligible_lines": 2076,
+      "predicted_lines": 1992,
+      "matched_lines": 1838,
+      "tight_matches": 1381,
+      "handwritten_coverage": 0.8853564547206165,
+      "unmatched_predictions": 154,
+      "missed_lines": 238
+    },
+    "human50-silver50": {
+      "mAP": 0.49881726210975397,
+      "AP50": 0.7155574403889232,
+      "AP_by_type": {
+        "handwritten": 0.5447521134132935,
+        "printed": 0.09470029927667394,
+        "formula": 0.5261551612183593,
+        "table": 0.6112376237361029,
+        "annotation": 0.3022805355084237,
+        "image": 0.6234861907243355,
+        "graph": 0.7891089108910891
+      },
+      "checkpoint": "models/rf-small-mixed/human50-silver50/best",
+      "eligible_lines": 2076,
+      "predicted_lines": 2048,
+      "matched_lines": 1862,
+      "tight_matches": 1347,
+      "handwritten_coverage": 0.896917148362235,
+      "unmatched_predictions": 186,
+      "missed_lines": 214
+    },
+    "human-only": {
+      "mAP": 0.5185325275480307,
+      "AP50": 0.7315594808424195,
+      "AP_by_type": {
+        "handwritten": 0.5660453606314013,
+        "printed": 0.13037668021711274,
+        "formula": 0.5279139207599255,
+        "table": 0.7206362910879102,
+        "annotation": 0.30002981240467774,
+        "image": 0.6936511508293687,
+        "graph": 0.6910744769058186
+      },
+      "checkpoint": "models/rf-small-mixed/human-only/best",
+      "eligible_lines": 2076,
+      "predicted_lines": 1986,
+      "matched_lines": 1835,
+      "tight_matches": 1396,
+      "handwritten_coverage": 0.8839113680154143,
+      "unmatched_predictions": 151,
+      "missed_lines": 241
+    }
+  }
+}

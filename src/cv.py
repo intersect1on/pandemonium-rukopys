@@ -49,11 +49,12 @@ def pages_with_split():
     return [page | {'split': assignments[page['file_name']]} for page in pages]
 
 
-def check_pages(pages):
+def check_pages(pages, *, image_root=None):
+    image_root = Path(image_root) if image_root is not None else snapshot() / 'train'
     counts = Counter()
     orientations = Counter()
     for index, page in enumerate(pages, 1):
-        with Image.open(snapshot() / 'train' / page['file_name']) as image:
+        with Image.open(image_root / page['file_name']) as image:
             orientations[str(image.getexif().get(274, 1))] += 1
             if image.size != (page['image_width'], page['image_height']):
                 raise ValueError(f'Image/metadata size mismatch: {page["file_name"]}')

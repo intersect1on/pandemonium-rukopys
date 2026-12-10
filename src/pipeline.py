@@ -1,6 +1,7 @@
 """Page -> detector -> line crops -> TrOCR -> text in reading order."""
 import gc
 import math
+from contextlib import nullcontext
 from pathlib import Path
 
 import jiwer
@@ -37,7 +38,7 @@ def recognize(model, processor, images, batch_size=16, **decoding):
     out = []
     for i in range(0, len(images), batch_size):
         pixels = processor(images=images[i:i + batch_size], return_tensors='pt').pixel_values
-        with torch.autocast('cuda', dtype=torch.bfloat16):
+        with torch.autocast('cuda', dtype=torch.bfloat16) if device.type == 'cuda' else nullcontext():
             ids = model.generate(pixels.to(device), use_cache=True, **decoding)
         out += processor.batch_decode(ids, skip_special_tokens=True)
     return [' '.join(t.split()) for t in out]
