@@ -22,6 +22,7 @@ from htr import REVISION, ROOT, SPLIT_FILE
 VARIANTS = {
     'rf-nano': ('Roboflow/rf-detr-nano', '9f201577d9415f0378084748d27e68586e6b3600'),
     'rf-small': ('Roboflow/rf-detr-small', '3bdc465063270f99769da5a1b4c00c68bd2d439d'),
+    'rf-large': ('Roboflow/rf-detr-large', 'f62f7dd5252b61097cbace33886045816dadbde9'),
     'rtv2-r18': ('PekingU/rtdetr_v2_r18vd', '5650961749fa93567c0d46fc7f43ea4f9e914107'),
     'dfine-small': ('ustc-community/dfine-small-coco', 'f79e65b5fbb33ceb9d3ebba042955d7410c608f8'),
     'deimv2-nano': ('harshaljanjani/DEIMv2_HGNetv2_N_COCO_Transformers', 'b23bfb92684c98e1adf60939fdef28e409991f68'),
@@ -114,15 +115,18 @@ class MPSIntegral(torch.nn.Module):
         return torch.nn.functional.linear(probabilities, project.to(corners.device).reshape(1, -1)).reshape(batch, queries, 4)
 
 
-def load_variant(name, checkpoint=None, size=640, device='gpu'):
+def load_variant(name, checkpoint=None, size=None, device='gpu', *, attention='eager'):
     location, revision = VARIANTS[name]
     kwargs = dict(revision=revision) if checkpoint is None else {}
     location = str(checkpoint or location)
-    processor = AutoImageProcessor.from_pretrained(location, **kwargs, size=dict(height=size, width=size))
+    if size is None and checkpoint is None and name != 'rf-large':
+        size = 640
+    processor_size = {} if size is None else dict(size=dict(height=size, width=size))
+    processor = AutoImageProcessor.from_pretrained(location, **kwargs, **processor_size)
     labels = dict(enumerate(CLASSES))
     model = AutoModelForObjectDetection.from_pretrained(location, **kwargs, id2label=labels,
         label2id={label: index for index, label in labels.items()}, ignore_mismatched_sizes=checkpoint is None,
-        attn_implementation='eager')
+        attn_implementation=attention)
     target = device_for(device)
     if target.type == 'mps':
         for module in model.modules():
@@ -138,17 +142,17 @@ def batch_loss(model, batch):
     return model(pixel_values=batch['pixel_values'].to(device), pixel_mask=batch['pixel_mask'].to(device), labels=labels).loss
 
 
-def optimizer_groups(name, model):
+def optimizer_groups(name, model, *, lr=1e-4, backbone_lr=1e-5, rf_backbone_lr=1.5e-4):
     grouped = {}
     for key, parameter in model.named_parameters():
         if not parameter.requires_grad:
             continue
-        rate = 1e-5 if 'backbone' in key else 1e-4
+        rate = backbone_lr if 'backbone' in key else lr
         if name.startswith('rf-') and 'backbone' in key:
             layer = re.search(r'encoder\.layer\.(\d+)\.', key)
             depth = model.config.backbone_config.num_hidden_layers
             distance = depth - 1 - int(layer[1]) if layer else depth if 'embeddings' in key else 0
-            rate = 1.5e-4 * .8 ** distance
+            rate = rf_backbone_lr * .8 ** distance
         grouped.setdefault(rate, []).append(parameter)
     return [dict(params=parameters, lr=rate, base_lr=rate) for rate, parameters in grouped.items()]
 
