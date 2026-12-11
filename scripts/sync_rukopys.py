@@ -116,20 +116,30 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--detector-train', action='store_true',
                         help='Fetch human train/val and reviewed silver images only')
+    parser.add_argument('--vlm-train', action='store_true',
+                        help='Fetch human train/val, reviewed silver pool, and screened extra silver non-HW pages')
     args = parser.parse_args()
     api = HfApi(token=token_from_env())
     with TemporaryDirectory(dir=ROOT / 'data') as temporary:
         cache = LOCAL_CACHE if LOCAL_CACHE.is_dir() else Path(HF_HUB_CACHE) / CACHE_NAME
         sync_split(api, cache, temporary, REVISION, 'train', 1330)
-        if args.detector_train:
+        if args.detector_train or args.vlm_train:
             metadata = cache / 'snapshots' / SILVER_TEST_REVISION / 'silver/metadata.jsonl'
             if not metadata.is_file():
                 metadata = Path(hf_hub_download(DATASET_ID, 'silver/metadata.jsonl', repo_type='dataset',
                                                 revision=SILVER_TEST_REVISION, token=api.token))
-            pages = approved_pages([json.loads(line) for line in metadata.read_text().splitlines()],
-                                   ROOT / 'data/splits/silver_pool.csv')
-            sync_split(api, cache, temporary, SILVER_TEST_REVISION, 'silver', len(pages),
-                       {page['file_name'] for page in pages})
+            all_silver = [json.loads(line) for line in metadata.read_text().splitlines()]
+            pages = approved_pages(all_silver, ROOT / 'data/splits/silver_pool.csv')
+            selected = {page['file_name'] for page in pages}
+            if args.vlm_train:
+                extra_manifest = ROOT / 'data/splits/vlm_extra_silver.csv'
+                if extra_manifest.is_file():
+                    import csv
+                    by_id = {Path(p['file_name']).stem: p['file_name'] for p in all_silver}
+                    for row in csv.DictReader(extra_manifest.open(encoding='utf-8', newline='')):
+                        if row['page_id'] in by_id:
+                            selected.add(by_id[row['page_id']])
+            sync_split(api, cache, temporary, SILVER_TEST_REVISION, 'silver', len(selected), selected)
         else:
             sync_split(api, cache, temporary, SILVER_TEST_REVISION, 'silver', 8930)
             sync_split(api, cache, temporary, SILVER_TEST_REVISION, 'test', 382)

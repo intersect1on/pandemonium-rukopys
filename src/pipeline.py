@@ -59,6 +59,69 @@ def transcribe(page, regions, model, processor, *, image_root=None, **decoding):
     return [r | dict(text=next(texts) if r['type'] == 'handwritten' else None) for r in regions]
 
 
+def transcribe_page_vlm(
+    page,
+    regions,
+    *,
+    htr_vlm=None,
+    non_hw_vlm=None,
+    trocr=None,
+    image_root=None,
+    batch_size=8,
+    bf16=True,
+    **trocr_decoding,
+):
+    """Route detected regions to HTR (VLM or TrOCR), non-HW VLM, and empty image/graph outputs.
+
+    `htr_vlm` and `non_hw_vlm` are optional `(model, processor, model_key)` tuples (can be the
+    same tuple for a unified 5-type VLM). `trocr` is an optional `(model, processor)` tuple.
+    """
+    from vlm import EMPTY_TYPES, NON_HW_TYPES, predict_pil_crops
+
+    image_root = Path(image_root) if image_root is not None else snapshot() / 'train'
+    crops = {}
+    with Image.open(image_root / page['file_name']) as source:
+        for idx, r in enumerate(regions):
+            if r['type'] in EMPTY_TYPES:
+                continue
+            x1, y1, x2, y2 = r['box']
+            crops[idx] = source.crop((math.floor(x1), math.floor(y1), math.ceil(x2), math.ceil(y2))).convert('RGB')
+
+    texts = {}
+    hw_indices = [i for i, r in enumerate(regions) if r['type'] == 'handwritten']
+    non_hw_indices = [i for i, r in enumerate(regions) if r['type'] in NON_HW_TYPES]
+
+    if hw_indices:
+        if htr_vlm is not None:
+            m, p, k = htr_vlm
+            preds = predict_pil_crops(m, p, k, [crops[i] for i in hw_indices], ['handwritten'] * len(hw_indices),
+                                      batch_size=batch_size, bf16=bf16)
+            texts.update(zip(hw_indices, preds))
+        elif trocr is not None:
+            m, p = trocr
+            t_crops = []
+            for i in hw_indices:
+                c = crops[i].copy()
+                c.thumbnail((1024, 1024))
+                t_crops.append(c)
+            preds = recognize(m, p, t_crops, **trocr_decoding)
+            texts.update(zip(hw_indices, preds))
+
+    if non_hw_indices and non_hw_vlm is not None:
+        m, p, k = non_hw_vlm
+        preds = predict_pil_crops(m, p, k, [crops[i] for i in non_hw_indices],
+                                  [regions[i]['type'] for i in non_hw_indices], batch_size=batch_size, bf16=bf16)
+        texts.update(zip(non_hw_indices, preds))
+
+    out = []
+    for i, r in enumerate(regions):
+        if r['type'] in EMPTY_TYPES:
+            out.append(r | dict(text=''))
+        else:
+            out.append(r | dict(text=texts.get(i)))
+    return out
+
+
 def reference_lines(page):
     """Eligible ground-truth lines in the same top-to-bottom order as the detections."""
     lines = [(r['bbox'], clean_text(r['text'])) for r in page['regions'] if is_htr_line(r)]
