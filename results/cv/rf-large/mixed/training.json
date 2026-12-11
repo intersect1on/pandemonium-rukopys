@@ -1,0 +1,152 @@
+{
+  "identity": {
+    "model": "Roboflow/rf-detr-large",
+    "model_revision": "f62f7dd5252b61097cbace33886045816dadbde9",
+    "size": 704,
+    "seed": 42,
+    "human_revision": "78697007cfa5f77aae5d3b9fcedfac3169f84fb6",
+    "validation_split_sha256": "51c79caa343c7c20f00345f8b9dd65a772fae615958ed0633353e900e3dfb476",
+    "silver_revision": "50b4cdc0e861ae2adf481def238068563f405ff8",
+    "human_annotations_sha256": "ee0f4b8dbd7953b524aae20f4bda44fd569512c270a302f9710de4bb5c1d46fb",
+    "silver_manifest_sha256": "8a1814fba71c1eb440f94a8a762bbf5e530556f7fc89ff31e84770322944cc57",
+    "batch_size": 4,
+    "effective_batch": 8,
+    "workers": 4,
+    "device": "cuda",
+    "bf16": true,
+    "torch_version": "2.14.1+cu130",
+    "stage": "mixed",
+    "config": {
+      "min_epochs": 4,
+      "max_epochs": 8,
+      "patience": 3,
+      "lr": 3e-05,
+      "backbone_lr": 1.5e-05,
+      "warmup": 45,
+      "min_delta": 0.002
+    },
+    "parent_weights_sha256": "5bf227c5b541f55a8cc82fdd0ea76837eec36952b2590fdc7e102919b60b6e90"
+  },
+  "status": "early_stopped",
+  "best_epoch": 4,
+  "history": [
+    {
+      "epoch": 0,
+      "epoch_complete": false,
+      "mAP": 0.5176296074869344,
+      "AP50": 0.7470198122674556,
+      "AP_by_type": {
+        "handwritten": 0.5452147785937621,
+        "printed": 0.2488921735384341,
+        "formula": 0.5065212208363905,
+        "table": 0.6374790145587653,
+        "annotation": 0.26051475456858064,
+        "image": 0.5549882315948353,
+        "graph": 0.8697970787177727
+      },
+      "eligible_lines": 2076,
+      "predicted_lines": 1888,
+      "matched_lines": 1735,
+      "tight_matches": 1317,
+      "handwritten_coverage": 0.8357418111753372,
+      "unmatched_predictions": 153,
+      "missed_lines": 341
+    },
+    {
+      "epoch": 1,
+      "epoch_complete": true,
+      "train_loss": 5.481942876974742,
+      "mAP": 0.4988325002903114,
+      "AP50": 0.7295305458640331,
+      "AP_by_type": {
+        "handwritten": 0.5445695418862417,
+        "printed": 0.22512715542210943,
+        "formula": 0.5029616466659456,
+        "table": 0.6247123471652377,
+        "annotation": 0.2933390024098346,
+        "image": 0.5817764591859059,
+        "graph": 0.7193413492969053
+      },
+      "eligible_lines": 2076,
+      "predicted_lines": 1938,
+      "matched_lines": 1774,
+      "tight_matches": 1323,
+      "handwritten_coverage": 0.8545279383429673,
+      "unmatched_predictions": 164,
+      "missed_lines": 302,
+      "minutes": 0.6194472189992666
+    },
+    {
+      "epoch": 2,
+      "epoch_complete": true,
+      "train_loss": 5.480977478822072,
+      "mAP": 0.47633134990226217,
+      "AP50": 0.6972519727164803,
+      "AP_by_type": {
+        "handwritten": 0.5433951364537919,
+        "printed": 0.1955257429760301,
+        "formula": 0.5104409102542751,
+        "table": 0.5349762477353439,
+        "annotation": 0.2804834739222773,
+        "image": 0.6013703899251938,
+        "graph": 0.6681275480489225
+      },
+      "eligible_lines": 2076,
+      "predicted_lines": 1947,
+      "matched_lines": 1769,
+      "tight_matches": 1303,
+      "handwritten_coverage": 0.8521194605009634,
+      "unmatched_predictions": 178,
+      "missed_lines": 307,
+      "minutes": 0.6218043193298702
+    },
+    {
+      "epoch": 3,
+      "epoch_complete": true,
+      "train_loss": 5.244232745170593,
+      "mAP": 0.5095587852354371,
+      "AP50": 0.7309983902947474,
+      "AP_by_type": {
+        "handwritten": 0.5520178579239835,
+        "printed": 0.24760339343027823,
+        "formula": 0.5094312224933312,
+        "table": 0.48361941949545423,
+        "annotation": 0.27997582981993807,
+        "image": 0.6160459517028962,
+        "graph": 0.8782178217821782
+      },
+      "eligible_lines": 2076,
+      "predicted_lines": 2029,
+      "matched_lines": 1816,
+      "tight_matches": 1359,
+      "handwritten_coverage": 0.8747591522157996,
+      "unmatched_predictions": 213,
+      "missed_lines": 260,
+      "minutes": 0.6209115114683906
+    },
+    {
+      "epoch": 4,
+      "epoch_complete": true,
+      "train_loss": 5.307802097797394,
+      "mAP": 0.5120779872838542,
+      "AP50": 0.7463331703873053,
+      "AP_by_type": {
+        "handwritten": 0.5453668806891709,
+        "printed": 0.32751965614723855,
+        "formula": 0.5018935773726498,
+        "table": 0.5745000270464649,
+        "annotation": 0.2689784107235698,
+        "image": 0.6053347645982223,
+        "graph": 0.7609525944096628
+      },
+      "eligible_lines": 2076,
+      "predicted_lines": 1864,
+      "matched_lines": 1736,
+      "tight_matches": 1271,
+      "handwritten_coverage": 0.8362235067437379,
+      "unmatched_predictions": 128,
+      "missed_lines": 340,
+      "minutes": 0.6325931712829819
+    }
+  ]
+}
