@@ -71,7 +71,7 @@ def evaluate(model, processor, val, batch_size):
     return {key: metrics[key] for key in ('mAP', 'AP50', 'AP_by_type')} | coverage
 
 
-def train_epoch(model, loader, optimizer, scheduler, epoch, bf16, deadline=None):
+def train_epoch(model, loader, optimizer, scheduler, epoch, bf16, deadline=None, ema=None):
     model.train()
     optimizer.zero_grad(set_to_none=True)
     losses = []
@@ -95,6 +95,8 @@ def train_epoch(model, loader, optimizer, scheduler, epoch, bf16, deadline=None)
             optimizer.step()
             scheduler.step()
             optimizer.zero_grad(set_to_none=True)
+            if ema is not None:
+                ema.update(model)
         if index == 0 or (index + 1) % 25 == 0 or index + 1 == len(loader):
             print(f'{device} epoch {epoch}: {index + 1}/{len(loader)} batches, '
                   f'loss {np.mean(losses[-25:]):.3f}, {(time.monotonic() - started)/60:.2f} min', flush=True)

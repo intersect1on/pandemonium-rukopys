@@ -116,6 +116,8 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--detector-train', action='store_true',
                         help='Fetch human train/val and reviewed silver images only')
+    parser.add_argument('--human-only', action='store_true',
+                        help='Fetch the 1,330 human train/val pages only (high-resolution detector runs)')
     parser.add_argument('--vlm-train', action='store_true',
                         help='Fetch human train/val, reviewed silver pool, and screened extra silver non-HW pages')
     args = parser.parse_args()
@@ -123,7 +125,9 @@ if __name__ == '__main__':
     with TemporaryDirectory(dir=ROOT / 'data') as temporary:
         cache = LOCAL_CACHE if LOCAL_CACHE.is_dir() else Path(HF_HUB_CACHE) / CACHE_NAME
         sync_split(api, cache, temporary, REVISION, 'train', 1330)
-        if args.detector_train or args.vlm_train:
+        if args.human_only:
+            pass
+        elif args.detector_train or args.vlm_train:
             metadata = cache / 'snapshots' / SILVER_TEST_REVISION / 'silver/metadata.jsonl'
             if not metadata.is_file():
                 metadata = Path(hf_hub_download(DATASET_ID, 'silver/metadata.jsonl', repo_type='dataset',

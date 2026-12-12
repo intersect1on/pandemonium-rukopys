@@ -1,0 +1,853 @@
+{
+  "detectors": {
+    "small-refined": "/home/stalex/unik_shit/ai/pandemonium-rukopys/models/rf-small-refined/best",
+    "large-human": "/home/stalex/unik_shit/ai/pandemonium-rukopys/models/rf-large/human/best",
+    "large-human_finish": "/home/stalex/unik_shit/ai/pandemonium-rukopys/models/rf-large/human_finish/best"
+  },
+  "score_threshold": 0.55,
+  "nms_iou": 0.5,
+  "decoding": {
+    "num_beams": 4,
+    "no_repeat_ngram_size": 0,
+    "max_length": 130
+  },
+  "split_sha256": "51c79caa343c7c20f00345f8b9dd65a772fae615958ed0633353e900e3dfb476",
+  "detection": {
+    "small-refined": {
+      "mAP": 0.5096989475029894,
+      "AP_by_type": {
+        "handwritten": 0.5537537704625121,
+        "printed": 0.13957520555823244,
+        "formula": 0.5013022481774068,
+        "table": 0.6072190218623026,
+        "annotation": 0.3104670081679265,
+        "image": 0.6540902297776947,
+        "graph": 0.8014851485148515
+      },
+      "reliable_nonHW_AP": 0.47299609273587856,
+      "handwritten_AP": 0.5537537704625121,
+      "handwritten_AP_95": [
+        0.5285258723018549,
+        0.5878281306804124
+      ],
+      "handwritten_coverage": 0.8954720616570327,
+      "handwritten_coverage_95": [
+        0.8581082250416732,
+        0.927195643549027
+      ],
+      "missed_lines": 217,
+      "unmatched_predictions": 197,
+      "unmatched_predictions_95": [
+        144.0,
+        256.0
+      ],
+      "tight_matches": 1399
+    },
+    "large-human": {
+      "mAP": 0.5181855631795593,
+      "AP_by_type": {
+        "handwritten": 0.5449683116816685,
+        "printed": 0.24899390073410207,
+        "formula": 0.5068275654965595,
+        "table": 0.6390403962038913,
+        "annotation": 0.26028067468692917,
+        "image": 0.5577359869527926,
+        "graph": 0.8694521065009727
+      },
+      "reliable_nonHW_AP": 0.4687162121291267,
+      "handwritten_AP": 0.5449683116816685,
+      "handwritten_AP_95": [
+        0.5173879939217036,
+        0.5778548636309084
+      ],
+      "handwritten_coverage": 0.8367052023121387,
+      "handwritten_coverage_95": [
+        0.790738176434627,
+        0.8775257222473622
+      ],
+      "missed_lines": 339,
+      "unmatched_predictions": 151,
+      "unmatched_predictions_95": [
+        100.0,
+        213.02499999999998
+      ],
+      "tight_matches": 1323,
+      "vs_reference": {
+        "reference": "small-refined",
+        "handwritten_AP_diff": -0.00878545878084358,
+        "handwritten_AP_diff_95": [
+          -0.021170809208927548,
+          0.005094468988020932
+        ],
+        "coverage_diff": -0.05876685934489401,
+        "coverage_diff_95": [
+          -0.07685184142992214,
+          -0.041746271865929344
+        ],
+        "unmatched_diff": -46,
+        "unmatched_diff_95": [
+          -80.025,
+          -10.0
+        ]
+      }
+    },
+    "large-human_finish": {
+      "mAP": 0.5311901764133815,
+      "AP_by_type": {
+        "handwritten": 0.5504832990947823,
+        "printed": 0.28384879933714147,
+        "formula": 0.5094432100361511,
+        "table": 0.6952802980157989,
+        "annotation": 0.29065249466785087,
+        "image": 0.5983041018387553,
+        "graph": 0.7903190319031903
+      },
+      "reliable_nonHW_AP": 0.49845866757326696,
+      "handwritten_AP": 0.5504832990947823,
+      "handwritten_AP_95": [
+        0.5220460952296526,
+        0.5859807142228305
+      ],
+      "handwritten_coverage": 0.846820809248555,
+      "handwritten_coverage_95": [
+        0.8022165838702167,
+        0.886693855280094
+      ],
+      "missed_lines": 318,
+      "unmatched_predictions": 161,
+      "unmatched_predictions_95": [
+        105.0,
+        228.02499999999998
+      ],
+      "tight_matches": 1331,
+      "vs_reference": {
+        "reference": "small-refined",
+        "handwritten_AP_diff": -0.0032704713677297326,
+        "handwritten_AP_diff_95": [
+          -0.01870049402982537,
+          0.01187192326724046
+        ],
+        "coverage_diff": -0.048651252408477785,
+        "coverage_diff_95": [
+          -0.0671507376328922,
+          -0.03195578492691255
+        ],
+        "unmatched_diff": -36,
+        "unmatched_diff_95": [
+          -79.0,
+          8.0
+        ]
+      }
+    }
+  },
+  "page_cer": [
+    {
+      "recognizer": "A",
+      "detector": "small-refined",
+      "pad": 0.0,
+      "threshold": 0.4,
+      "page_CER": 0.17161057656778847,
+      "CER_95": [
+        0.13868117862154583,
+        0.21159649642822442
+      ],
+      "by_source": {
+        "archive": 0.1475,
+        "dictation": 0.1168,
+        "school": 0.2254,
+        "university": 0.2639
+      }
+    },
+    {
+      "recognizer": "A",
+      "detector": "small-refined",
+      "pad": 0.0,
+      "threshold": 0.45,
+      "page_CER": 0.17487695650246088,
+      "CER_95": [
+        0.14186411803513638,
+        0.21465737331682525
+      ],
+      "by_source": {
+        "archive": 0.1565,
+        "dictation": 0.1191,
+        "school": 0.2237,
+        "university": 0.2701
+      }
+    },
+    {
+      "recognizer": "A",
+      "detector": "small-refined",
+      "pad": 0.0,
+      "threshold": 0.5,
+      "page_CER": 0.17614803647703928,
+      "CER_95": [
+        0.14326175815936967,
+        0.21584402042920206
+      ],
+      "by_source": {
+        "archive": 0.1631,
+        "dictation": 0.1211,
+        "school": 0.2209,
+        "university": 0.2696
+      }
+    },
+    {
+      "recognizer": "A",
+      "detector": "small-refined",
+      "pad": 0.0,
+      "threshold": 0.55,
+      "page_CER": 0.18504559629908807,
+      "CER_95": [
+        0.15303113833832108,
+        0.22489352106563365
+      ],
+      "by_source": {
+        "archive": 0.1631,
+        "dictation": 0.1381,
+        "school": 0.2269,
+        "university": 0.2709
+      }
+    },
+    {
+      "recognizer": "A",
+      "detector": "small-refined",
+      "pad": 0.0,
+      "threshold": 0.6,
+      "page_CER": 0.18989343620213128,
+      "CER_95": [
+        0.15670185838191417,
+        0.23009484642638514
+      ],
+      "diff_vs_reference": 0.004847839903043216,
+      "diff_95": [
+        0.0008545013859608111,
+        0.009448623482199403
+      ],
+      "by_source": {
+        "archive": 0.1677,
+        "dictation": 0.1473,
+        "school": 0.2249,
+        "university": 0.2736
+      }
+    },
+    {
+      "recognizer": "A",
+      "detector": "small-refined",
+      "pad": 0.05,
+      "threshold": 0.55,
+      "page_CER": 0.18439527631209449,
+      "CER_95": [
+        0.15197452120465213,
+        0.22482206890907108
+      ],
+      "diff_vs_reference": -0.0006503199869935805,
+      "diff_95": [
+        -0.002594345606509506,
+        0.0011152057015826847
+      ],
+      "by_source": {
+        "archive": 0.1572,
+        "dictation": 0.1389,
+        "school": 0.2271,
+        "university": 0.2704
+      }
+    },
+    {
+      "recognizer": "A",
+      "detector": "small-refined",
+      "pad": 0.1,
+      "threshold": 0.55,
+      "page_CER": 0.18795725624085488,
+      "CER_95": [
+        0.15521995761802435,
+        0.2299713648848613
+      ],
+      "diff_vs_reference": 0.0029116599417668143,
+      "diff_95": [
+        0.00026289765019876993,
+        0.005710075353103117
+      ],
+      "by_source": {
+        "archive": 0.1605,
+        "dictation": 0.1421,
+        "school": 0.2295,
+        "university": 0.2766
+      }
+    },
+    {
+      "recognizer": "A",
+      "detector": "large-human",
+      "pad": 0.0,
+      "threshold": 0.4,
+      "page_CER": 0.18684875626302488,
+      "CER_95": [
+        0.15183815242354742,
+        0.22880279555012042
+      ],
+      "diff_vs_reference": 0.0018031599639368179,
+      "diff_95": [
+        -0.011139255881742523,
+        0.015071317874314845
+      ],
+      "by_source": {
+        "archive": 0.1643,
+        "dictation": 0.135,
+        "school": 0.2356,
+        "university": 0.2765
+      }
+    },
+    {
+      "recognizer": "A",
+      "detector": "large-human",
+      "pad": 0.0,
+      "threshold": 0.45,
+      "page_CER": 0.1890361962192761,
+      "CER_95": [
+        0.15324864232197186,
+        0.2305088195843675
+      ],
+      "diff_vs_reference": 0.0039905999201880205,
+      "diff_95": [
+        -0.00862965873120467,
+        0.016598611670150757
+      ],
+      "by_source": {
+        "archive": 0.1643,
+        "dictation": 0.1376,
+        "school": 0.2326,
+        "university": 0.2867
+      }
+    },
+    {
+      "recognizer": "A",
+      "detector": "large-human",
+      "pad": 0.0,
+      "threshold": 0.5,
+      "page_CER": 0.20094887598102248,
+      "CER_95": [
+        0.16540571106236038,
+        0.24202114993952015
+      ],
+      "diff_vs_reference": 0.015903279681934418,
+      "diff_95": [
+        0.0021350122226831475,
+        0.029570252722625666
+      ],
+      "by_source": {
+        "archive": 0.1729,
+        "dictation": 0.1539,
+        "school": 0.2399,
+        "university": 0.2967
+      }
+    },
+    {
+      "recognizer": "A",
+      "detector": "large-human",
+      "pad": 0.0,
+      "threshold": 0.55,
+      "page_CER": 0.20825019583499607,
+      "CER_95": [
+        0.17320326705458927,
+        0.24899793712352625
+      ],
+      "diff_vs_reference": 0.023204599535908005,
+      "diff_95": [
+        0.010256312707275093,
+        0.036309312678491266
+      ],
+      "by_source": {
+        "archive": 0.1823,
+        "dictation": 0.1634,
+        "school": 0.2428,
+        "university": 0.3018
+      }
+    },
+    {
+      "recognizer": "A",
+      "detector": "large-human",
+      "pad": 0.0,
+      "threshold": 0.6,
+      "page_CER": 0.21345275573094488,
+      "CER_95": [
+        0.17930319389393123,
+        0.25261041171435544
+      ],
+      "diff_vs_reference": 0.028407159431856815,
+      "diff_95": [
+        0.015171916802074031,
+        0.041157283087431
+      ],
+      "by_source": {
+        "archive": 0.1869,
+        "dictation": 0.1709,
+        "school": 0.2443,
+        "university": 0.3068
+      }
+    },
+    {
+      "recognizer": "A",
+      "detector": "large-human_finish",
+      "pad": 0.0,
+      "threshold": 0.4,
+      "page_CER": 0.18647925627041487,
+      "CER_95": [
+        0.1514448001105467,
+        0.2288242102333487
+      ],
+      "diff_vs_reference": 0.0014336599713268006,
+      "diff_95": [
+        -0.009436112397472596,
+        0.013512569324523757
+      ],
+      "by_source": {
+        "archive": 0.1553,
+        "dictation": 0.1337,
+        "school": 0.2387,
+        "university": 0.2827
+      }
+    },
+    {
+      "recognizer": "A",
+      "detector": "large-human_finish",
+      "pad": 0.0,
+      "threshold": 0.45,
+      "page_CER": 0.18797203624055928,
+      "CER_95": [
+        0.15322182560340472,
+        0.22999992142336936
+      ],
+      "diff_vs_reference": 0.0029264399414712094,
+      "diff_95": [
+        -0.007275148160726162,
+        0.013398958944654888
+      ],
+      "by_source": {
+        "archive": 0.1589,
+        "dictation": 0.139,
+        "school": 0.2334,
+        "university": 0.2812
+      }
+    },
+    {
+      "recognizer": "A",
+      "detector": "large-human_finish",
+      "pad": 0.0,
+      "threshold": 0.5,
+      "page_CER": 0.1964557560708849,
+      "CER_95": [
+        0.1616561356089977,
+        0.2385602169110298
+      ],
+      "diff_vs_reference": 0.011410159771796824,
+      "diff_95": [
+        0.001201851736050727,
+        0.02175628295821035
+      ],
+      "by_source": {
+        "archive": 0.1723,
+        "dictation": 0.1513,
+        "school": 0.2344,
+        "university": 0.2849
+      }
+    },
+    {
+      "recognizer": "A",
+      "detector": "large-human_finish",
+      "pad": 0.0,
+      "threshold": 0.55,
+      "page_CER": 0.2017026559659469,
+      "CER_95": [
+        0.16743730385081587,
+        0.24277667438957756
+      ],
+      "diff_vs_reference": 0.01665705966685882,
+      "diff_95": [
+        0.005989405702400397,
+        0.027332808121982424
+      ],
+      "by_source": {
+        "archive": 0.1803,
+        "dictation": 0.1577,
+        "school": 0.2322,
+        "university": 0.2939
+      }
+    },
+    {
+      "recognizer": "A",
+      "detector": "large-human_finish",
+      "pad": 0.0,
+      "threshold": 0.6,
+      "page_CER": 0.21026027579479448,
+      "CER_95": [
+        0.1769315451264201,
+        0.24935591288015688
+      ],
+      "diff_vs_reference": 0.02521467949570641,
+      "diff_95": [
+        0.014640039160992862,
+        0.0369554221368058
+      ],
+      "by_source": {
+        "archive": 0.1971,
+        "dictation": 0.1682,
+        "school": 0.2362,
+        "university": 0.2951
+      }
+    },
+    {
+      "recognizer": "M",
+      "detector": "small-refined",
+      "pad": 0.0,
+      "threshold": 0.4,
+      "page_CER": 0.16294949674101006,
+      "CER_95": [
+        0.13033898486870868,
+        0.20319873950481065
+      ],
+      "by_source": {
+        "archive": 0.1248,
+        "dictation": 0.118,
+        "school": 0.2178,
+        "university": 0.243
+      }
+    },
+    {
+      "recognizer": "M",
+      "detector": "small-refined",
+      "pad": 0.0,
+      "threshold": 0.45,
+      "page_CER": 0.16636367667272647,
+      "CER_95": [
+        0.13427857174840546,
+        0.2065492689540472
+      ],
+      "by_source": {
+        "archive": 0.1343,
+        "dictation": 0.1206,
+        "school": 0.2164,
+        "university": 0.2487
+      }
+    },
+    {
+      "recognizer": "M",
+      "detector": "small-refined",
+      "pad": 0.0,
+      "threshold": 0.5,
+      "page_CER": 0.16757563664848726,
+      "CER_95": [
+        0.1351624253407562,
+        0.2070769153104515
+      ],
+      "by_source": {
+        "archive": 0.1403,
+        "dictation": 0.1224,
+        "school": 0.214,
+        "university": 0.2482
+      }
+    },
+    {
+      "recognizer": "M",
+      "detector": "small-refined",
+      "pad": 0.0,
+      "threshold": 0.55,
+      "page_CER": 0.17641407647171847,
+      "CER_95": [
+        0.14430389190544066,
+        0.2172407688404255
+      ],
+      "by_source": {
+        "archive": 0.1403,
+        "dictation": 0.1393,
+        "school": 0.2197,
+        "university": 0.2498
+      }
+    },
+    {
+      "recognizer": "M",
+      "detector": "small-refined",
+      "pad": 0.0,
+      "threshold": 0.6,
+      "page_CER": 0.18163141636737168,
+      "CER_95": [
+        0.1490744203353619,
+        0.22264873500721888
+      ],
+      "diff_vs_reference": 0.005217339895653206,
+      "diff_95": [
+        0.0013978772035733362,
+        0.00963571453798633
+      ],
+      "by_source": {
+        "archive": 0.1451,
+        "dictation": 0.1484,
+        "school": 0.2191,
+        "university": 0.253
+      }
+    },
+    {
+      "recognizer": "M",
+      "detector": "small-refined",
+      "pad": 0.05,
+      "threshold": 0.55,
+      "page_CER": 0.17573419648531607,
+      "CER_95": [
+        0.1437833733046714,
+        0.2157468650708314
+      ],
+      "diff_vs_reference": -0.0006798799864023986,
+      "diff_95": [
+        -0.0031678882162891366,
+        0.0015600089118886673
+      ],
+      "by_source": {
+        "archive": 0.1393,
+        "dictation": 0.1378,
+        "school": 0.2219,
+        "university": 0.2477
+      }
+    },
+    {
+      "recognizer": "M",
+      "detector": "small-refined",
+      "pad": 0.1,
+      "threshold": 0.55,
+      "page_CER": 0.17873453642530926,
+      "CER_95": [
+        0.14620112473183577,
+        0.22004282936231478
+      ],
+      "diff_vs_reference": 0.0023204599535907866,
+      "diff_95": [
+        0.00013809161767125918,
+        0.004880485083400868
+      ],
+      "by_source": {
+        "archive": 0.1409,
+        "dictation": 0.1397,
+        "school": 0.221,
+        "university": 0.2599
+      }
+    },
+    {
+      "recognizer": "M",
+      "detector": "large-human",
+      "pad": 0.0,
+      "threshold": 0.4,
+      "page_CER": 0.17636973647260526,
+      "CER_95": [
+        0.1416085830916202,
+        0.21716254350184822
+      ],
+      "diff_vs_reference": -4.433999911321318e-05,
+      "diff_95": [
+        -0.013434629411018783,
+        0.01358151860212041
+      ],
+      "by_source": {
+        "archive": 0.1409,
+        "dictation": 0.1347,
+        "school": 0.2275,
+        "university": 0.2505
+      }
+    },
+    {
+      "recognizer": "M",
+      "detector": "large-human",
+      "pad": 0.0,
+      "threshold": 0.45,
+      "page_CER": 0.17863107642737847,
+      "CER_95": [
+        0.14367796512111033,
+        0.22054777491002855
+      ],
+      "diff_vs_reference": 0.002216999955659993,
+      "diff_95": [
+        -0.011457815140133646,
+        0.01578664135599265
+      ],
+      "by_source": {
+        "archive": 0.1409,
+        "dictation": 0.1371,
+        "school": 0.2241,
+        "university": 0.2618
+      }
+    },
+    {
+      "recognizer": "M",
+      "detector": "large-human",
+      "pad": 0.0,
+      "threshold": 0.5,
+      "page_CER": 0.19069155618616887,
+      "CER_95": [
+        0.156180306828816,
+        0.23138736068780322
+      ],
+      "diff_vs_reference": 0.014277479714450397,
+      "diff_95": [
+        0.0003058419743912843,
+        0.02872978498129816
+      ],
+      "by_source": {
+        "archive": 0.1496,
+        "dictation": 0.1535,
+        "school": 0.2318,
+        "university": 0.2721
+      }
+    },
+    {
+      "recognizer": "M",
+      "detector": "large-human",
+      "pad": 0.0,
+      "threshold": 0.55,
+      "page_CER": 0.19821457603570847,
+      "CER_95": [
+        0.16355329729855345,
+        0.23901422754444818
+      ],
+      "diff_vs_reference": 0.021800499563989995,
+      "diff_95": [
+        0.008077900938268958,
+        0.03605553487607062
+      ],
+      "by_source": {
+        "archive": 0.1592,
+        "dictation": 0.163,
+        "school": 0.2352,
+        "university": 0.2778
+      }
+    },
+    {
+      "recognizer": "M",
+      "detector": "large-human",
+      "pad": 0.0,
+      "threshold": 0.6,
+      "page_CER": 0.20335801593283967,
+      "CER_95": [
+        0.16895130636305827,
+        0.24263287503358372
+      ],
+      "diff_vs_reference": 0.026943939461121197,
+      "diff_95": [
+        0.012825081144481982,
+        0.040763276061337776
+      ],
+      "by_source": {
+        "archive": 0.1645,
+        "dictation": 0.1699,
+        "school": 0.2366,
+        "university": 0.283
+      }
+    },
+    {
+      "recognizer": "M",
+      "detector": "large-human_finish",
+      "pad": 0.0,
+      "threshold": 0.4,
+      "page_CER": 0.17811377643772447,
+      "CER_95": [
+        0.14299228740354536,
+        0.21934867577074246
+      ],
+      "diff_vs_reference": 0.0016996999660059964,
+      "diff_95": [
+        -0.009698233242270041,
+        0.014653649198759111
+      ],
+      "by_source": {
+        "archive": 0.1376,
+        "dictation": 0.1352,
+        "school": 0.2309,
+        "university": 0.2583
+      }
+    },
+    {
+      "recognizer": "M",
+      "detector": "large-human_finish",
+      "pad": 0.0,
+      "threshold": 0.45,
+      "page_CER": 0.17985781640284368,
+      "CER_95": [
+        0.14580661653205054,
+        0.21993427310079616
+      ],
+      "diff_vs_reference": 0.003443739931125206,
+      "diff_95": [
+        -0.007233415855143154,
+        0.014989135383225079
+      ],
+      "by_source": {
+        "archive": 0.1414,
+        "dictation": 0.1407,
+        "school": 0.226,
+        "university": 0.2569
+      }
+    },
+    {
+      "recognizer": "M",
+      "detector": "large-human_finish",
+      "pad": 0.0,
+      "threshold": 0.5,
+      "page_CER": 0.18837109623257808,
+      "CER_95": [
+        0.1550357881038271,
+        0.2286996878106141
+      ],
+      "diff_vs_reference": 0.01195701976085961,
+      "diff_95": [
+        0.0013309069110617516,
+        0.023698821210926407
+      ],
+      "by_source": {
+        "archive": 0.1546,
+        "dictation": 0.153,
+        "school": 0.2266,
+        "university": 0.2615
+      }
+    },
+    {
+      "recognizer": "M",
+      "detector": "large-human_finish",
+      "pad": 0.0,
+      "threshold": 0.55,
+      "page_CER": 0.19352931612941368,
+      "CER_95": [
+        0.1599430017491682,
+        0.23255067249566908
+      ],
+      "diff_vs_reference": 0.017115239657695208,
+      "diff_95": [
+        0.005813760997231226,
+        0.029079182454709283
+      ],
+      "by_source": {
+        "archive": 0.1625,
+        "dictation": 0.1592,
+        "school": 0.2245,
+        "university": 0.2706
+      }
+    },
+    {
+      "recognizer": "M",
+      "detector": "large-human_finish",
+      "pad": 0.0,
+      "threshold": 0.6,
+      "page_CER": 0.20199825596003487,
+      "CER_95": [
+        0.16940289562786187,
+        0.24019194037492697
+      ],
+      "diff_vs_reference": 0.0255841794883164,
+      "diff_95": [
+        0.013047757880311005,
+        0.038569894226076165
+      ],
+      "by_source": {
+        "archive": 0.18,
+        "dictation": 0.1695,
+        "school": 0.2283,
+        "university": 0.2715
+      }
+    }
+  ]
+}
