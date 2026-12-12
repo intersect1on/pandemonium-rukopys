@@ -1,0 +1,408 @@
+page_id,region,source,region_type,language,crop_path,target,width,height,prediction
+2accc0fa-0368-4a59-9b16-ae107479c630,1,dictation,annotation,uk,non_hw_human/2accc0fa-0368-4a59-9b16-ae107479c630_001.jpg,25.10.,165,64,25.10.
+4092c230-ffd4-4e1b-8711-2e8bb8cafc85,0,dictation,annotation,uk,non_hw_human/4092c230-ffd4-4e1b-8711-2e8bb8cafc85_000.jpg,25.х.2024,467,154,25. X. 2024
+19a4d919-7607-469c-94c8-4208ae721bec,23,dictation,annotation,uk,non_hw_human/19a4d919-7607-469c-94c8-4208ae721bec_023.jpg,2,110,80,2
+30b0eaaa-927b-4b18-bdb5-8b5c399a733b,0,archive,annotation,uk,non_hw_human/30b0eaaa-927b-4b18-bdb5-8b5c399a733b_000.jpg,50 зв,197,215,50 р
+a456fb1c-2072-4594-aac3-bbb638bd864a,1,archive,annotation,uk,non_hw_human/a456fb1c-2072-4594-aac3-bbb638bd864a_001.jpg,3/0,86,111,2/10
+0dcd7142-b9e9-49da-aeee-b630bc6ad395,0,archive,annotation,uk,non_hw_human/0dcd7142-b9e9-49da-aeee-b630bc6ad395_000.jpg,17,148,137,179
+2930b74f-563f-44c9-86c2-3de15b094366,0,archive,annotation,uk,non_hw_human/2930b74f-563f-44c9-86c2-3de15b094366_000.jpg,14,128,115,17
+2930b74f-563f-44c9-86c2-3de15b094366,2,archive,annotation,uk,non_hw_human/2930b74f-563f-44c9-86c2-3de15b094366_002.jpg,26,153,112,26
+1e4945d1-639b-4ecc-a131-f1f8df641a01,0,archive,annotation,uk,non_hw_human/1e4945d1-639b-4ecc-a131-f1f8df641a01_000.jpg,58 зв,178,285,58 б
+33066d82-e7bc-4753-8bb9-30eaf13b1705,0,archive,annotation,uk,non_hw_human/33066d82-e7bc-4753-8bb9-30eaf13b1705_000.jpg,2зв,197,254,321
+3490239b-c077-4cc7-903d-931e215679d7,0,archive,annotation,uk,non_hw_human/3490239b-c077-4cc7-903d-931e215679d7_000.jpg,41 зв,166,161,4126
+22c872fa-d9ae-427c-bb23-fc5edce08722,0,archive,annotation,uk,non_hw_human/22c872fa-d9ae-427c-bb23-fc5edce08722_000.jpg,66 об,122,94,686
+e3a38762-218e-4461-aeb5-a14a9e1ba047,0,archive,annotation,uk,non_hw_human/e3a38762-218e-4461-aeb5-a14a9e1ba047_000.jpg,27зв,196,230,258/6
+629c5464-2f1a-4405-975c-b7111ba3eb99,0,archive,annotation,uk,non_hw_human/629c5464-2f1a-4405-975c-b7111ba3eb99_000.jpg,52,319,145,521
+b07c2d09-cba1-478a-a866-944d130ab8f7,33,archive,annotation,uk,non_hw_human/b07c2d09-cba1-478a-a866-944d130ab8f7_033.jpg,8,48,85,8
+1efb3e81-2787-406d-812b-0ce45634112d,19,university,annotation,uk,non_hw_human/1efb3e81-2787-406d-812b-0ce45634112d_019.jpg,18,80,108,18
+1efb3e81-2787-406d-812b-0ce45634112d,27,university,annotation,uk,non_hw_human/1efb3e81-2787-406d-812b-0ce45634112d_027.jpg,20,90,85,20
+07943539-2b53-4dae-8214-66907705e691,0,university,formula,uk,non_hw_human/07943539-2b53-4dae-8214-66907705e691_000.jpg,1. 2x4,361,218,1. 2 \times 4
+07943539-2b53-4dae-8214-66907705e691,1,university,formula,uk,non_hw_human/07943539-2b53-4dae-8214-66907705e691_001.jpg,2. { 3x - 2y = 5,816,216,2. \begin{cases} 3x - 2y = 5 \\ 4x + y = 3 \end{cases}
+07943539-2b53-4dae-8214-66907705e691,2,university,formula,uk,non_hw_human/07943539-2b53-4dae-8214-66907705e691_002.jpg,{ 4x + y = 3,660,220,4x + y = 3
+07943539-2b53-4dae-8214-66907705e691,3,university,formula,uk,non_hw_human/07943539-2b53-4dae-8214-66907705e691_003.jpg,Δ = |3 -2/4 1| = 3 + 8 = 11,1103,228,\Delta = \begin{vmatrix} 3 & 2 \\ 4 & 1 \end{vmatrix} = 3 + 8 = 11
+07943539-2b53-4dae-8214-66907705e691,4,university,formula,uk,non_hw_human/07943539-2b53-4dae-8214-66907705e691_004.jpg,Δx = | 5 -2/3 1 | = 5 + 6 = 11,1103,255,\Delta_x = \begin{vmatrix} 5 & -2 \\ 3 & 1 \end{vmatrix} = 5 + 6 = 11
+07943539-2b53-4dae-8214-66907705e691,5,university,formula,uk,non_hw_human/07943539-2b53-4dae-8214-66907705e691_005.jpg,Δy = | 3 5/4 3 | = 9 -20 = -11,1166,266,\Delta_y = \begin{vmatrix} 3 & 5 \\ 1 & 3 \end{vmatrix} = 9 - 20 = -11
+07943539-2b53-4dae-8214-66907705e691,6,university,formula,uk,non_hw_human/07943539-2b53-4dae-8214-66907705e691_006.jpg,X = \frac{\Delta x}{\Delta} = \frac{11}{11} = 1,815,271,x = \frac{Dx}{D} = \frac{11}{11} = 1
+07943539-2b53-4dae-8214-66907705e691,8,university,formula,uk,non_hw_human/07943539-2b53-4dae-8214-66907705e691_008.jpg,y = \frac{\Delta y}{\Delta} = \frac{-11}{11} = -1,848,258,y = \frac{\Delta y}{\Delta} = \frac{-11}{11} = -1
+07943539-2b53-4dae-8214-66907705e691,11,university,formula,uk,non_hw_human/07943539-2b53-4dae-8214-66907705e691_011.jpg,6: ∫cos5xdx = 1/5 sin(5x) + C,1393,332,6: \int \cos 5x dx = \frac{1}{5} \sin(5x) + C
+07943539-2b53-4dae-8214-66907705e691,12,university,formula,uk,non_hw_human/07943539-2b53-4dae-8214-66907705e691_012.jpg,7. A = \begin{pmatrix} 3 & 2 & -1 \\ 2 & -1 & 2 \\ -1 & 3 & 1 \end{pmatrix} M_{33} = \begin{pmatrix} 3 & 2 \\ 2 & -1 \end{pmatrix} = -3 - 4 = -7,1966,273,7. A = \begin{pmatrix} 3 & 2 & -1 \\ 2 & -1 & 2 \\ 1 & 3 & 1 \end{pmatrix} M_{33} = \begin{pmatrix} 3 & 2 \\ 2 & -1 \end{pmatrix} = -3 - 4 = -7
+07943539-2b53-4dae-8214-66907705e691,13,university,formula,uk,non_hw_human/07943539-2b53-4dae-8214-66907705e691_013.jpg,8. -t^2 + 7t + 30 -,919,273,8. -t^2 + 7t + 30
+07943539-2b53-4dae-8214-66907705e691,14,university,formula,uk,non_hw_human/07943539-2b53-4dae-8214-66907705e691_014.jpg,9. 1/x^n = x^-n V,719,274,9. \frac{1}{x^n} = x^{-n}
+07943539-2b53-4dae-8214-66907705e691,15,university,formula,uk,non_hw_human/07943539-2b53-4dae-8214-66907705e691_015.jpg,a^x b^x = (ab)^x V,628,199,a^x b^y = (ab)^x \vee
+07943539-2b53-4dae-8214-66907705e691,16,university,formula,uk,non_hw_human/07943539-2b53-4dae-8214-66907705e691_016.jpg,\sqrt[x]{\lambda}=x^{\frac{1}{n}} V,633,256,V_0 = 8 \frac{1}{2} V
+07943539-2b53-4dae-8214-66907705e691,17,university,formula,uk,non_hw_human/07943539-2b53-4dae-8214-66907705e691_017.jpg,10 \int_1 \frac{d x}{(1-2 x)^3},527,423,10 \int_1^2 \frac{dx}{(1-2x)^3}
+07943539-2b53-4dae-8214-66907705e691,18,university,formula,uk,non_hw_human/07943539-2b53-4dae-8214-66907705e691_018.jpg,"11. \begin{equation}\text { M1. } \left\lvert\, \begin{array}{ccc|cc}y & -3 & 1 \\0 & 3 & -2 \\0 & 0 & -1 & 0 & -3 \\0 & 3\end{array}=-(12)\right.\end{equation}",1260,431,11. \begin{pmatrix} 4 & -3 & 1 \\ 0 & 3 & -2 \\ 0 & 0 & -1 \end{pmatrix} \begin{pmatrix} 4 & -3 \\ 0 & 3 \\ 0 & 0 \end{pmatrix} = -12
+07943539-2b53-4dae-8214-66907705e691,19,university,formula,uk,non_hw_human/07943539-2b53-4dae-8214-66907705e691_019.jpg,12. | 4 -3 1 | | 8 3 -2 | |1 2 -1| . b23 =-2,1404,414,12. \begin{bmatrix} 4 & -3 & 1 \\ 8 & 3 & -2 \\ 1 & 2 & -1 \end{bmatrix} \cdot c_{23} = -2
+07943539-2b53-4dae-8214-66907705e691,20,university,formula,uk,non_hw_human/07943539-2b53-4dae-8214-66907705e691_020.jpg,| 3 -1 1 | | 3 -1 1 | |1 -3 1 | = | 2 1 | | -3 1 | =2-3=-1,2066,461,43. \begin{vmatrix} 3 & 2 & -1 \\ 3 & -1 & 1 \\ 1 & -3 & 1 \end{vmatrix} \quad M_{21} = \begin{vmatrix} 2 & -1 \\ 3 & 1 \end{vmatrix} = 2 - 3 = -1
+07943539-2b53-4dae-8214-66907705e691,21,university,formula,uk,non_hw_human/07943539-2b53-4dae-8214-66907705e691_021.jpg,14. (1 3; 0 2) . X = (2 11; 2 6),1050,360,14 \begin{pmatrix} 1 & 3 \\ 0 & 2 \end{pmatrix} \cdot X = \begin{pmatrix} 2 & 11 \\ 2 & 6 \end{pmatrix}
+07943539-2b53-4dae-8214-66907705e691,22,university,formula,uk,non_hw_human/07943539-2b53-4dae-8214-66907705e691_022.jpg,X = A^-1 · B,1422,315,A^{-1} \cdot A \cdot X = A^{-1} \cdot B \quad X = A^{-1} \cdot B
+07943539-2b53-4dae-8214-66907705e691,23,university,formula,uk,non_hw_human/07943539-2b53-4dae-8214-66907705e691_023.jpg,|A| = |1 3 / 0 2| = 2,959,274,(A) = |1 3; 0 2| = 2
+07943539-2b53-4dae-8214-66907705e691,24,university,formula,uk,non_hw_human/07943539-2b53-4dae-8214-66907705e691_024.jpg,x=\left(\begin{array}{ll}1 & -\frac{3}{2} \\0 & \frac{7}{2}\end{array}\right) \cdot\left(\begin{array}{ll}2 & 1 \\2 & 6\end{array}\right)=\left(^{-1}\right.,1084,386,X = \begin{pmatrix} 1 & -\frac{3}{7} \\ 0 & \frac{1}{2} \end{pmatrix} \cdot \begin{pmatrix} 2 & 1 \\ 2 & 6 \end{pmatrix} = \begin{pmatrix} -1 & 1 \\ 1 & 3 \end{pmatrix}
+07943539-2b53-4dae-8214-66907705e691,25,university,formula,uk,non_hw_human/07943539-2b53-4dae-8214-66907705e691_025.jpg,A11 = 2,440,273,A_{11} = 2
+07943539-2b53-4dae-8214-66907705e691,26,university,formula,uk,non_hw_human/07943539-2b53-4dae-8214-66907705e691_026.jpg,a(11)=1*2+(-(1)/(2)*2)=2-3=-1,1138,204,a_{11} = 1 \cdot 2 + (-\frac{3}{2} \cdot 2) = 2 - 3 = -1
+07943539-2b53-4dae-8214-66907705e691,27,university,formula,uk,non_hw_human/07943539-2b53-4dae-8214-66907705e691_027.jpg,A12 = 0,432,154,A_{12} = 0
+07943539-2b53-4dae-8214-66907705e691,28,university,formula,uk,non_hw_human/07943539-2b53-4dae-8214-66907705e691_028.jpg,A21=-3,419,162,A_{21} = -3
+07943539-2b53-4dae-8214-66907705e691,29,university,formula,uk,non_hw_human/07943539-2b53-4dae-8214-66907705e691_029.jpg,A22=1,415,186,A_{22} = 1
+369b5ac8-42a7-4a5c-8782-509974ddafad,4,university,annotation,uk,non_hw_human/369b5ac8-42a7-4a5c-8782-509974ddafad_004.jpg,+8б,102,90,± 8б
+369b5ac8-42a7-4a5c-8782-509974ddafad,6,university,annotation,uk,non_hw_human/369b5ac8-42a7-4a5c-8782-509974ddafad_006.jpg,графічні ф-ли?,262,129,прапорці ф-ли?
+369b5ac8-42a7-4a5c-8782-509974ddafad,10,university,annotation,uk,non_hw_human/369b5ac8-42a7-4a5c-8782-509974ddafad_010.jpg,Розв'язаня,251,114,розв'язання
+369b5ac8-42a7-4a5c-8782-509974ddafad,11,university,formula,uk,non_hw_human/369b5ac8-42a7-4a5c-8782-509974ddafad_011.jpg,"\begin{array}{l|l} 2) \text{ Дано:} & m_{s_1} = 100 \cdot 0,14 = 14 \text{ г} \\ m_1 = 100 \text{ г} & m_{s_2} = 200 \cdot 0,40 = 80 \text{ г} \\ m_2 = 200 \text{ г} & m_s = 14 + 80 = 94 \\ \omega_1 = 14\% & m_r = 100 + 200 = 300 \\ \omega = 40\% & \omega = \frac{94}{300} \cdot 100\% \approx 31,33\% \\ \hline \end{array}",799,397,"2) Дано: m_1 = 100 г m_2 = 200 г \omega_1 = 14% \omega = 40% m_{s1} = 100 \cdot 0,14 = 14 г m_{s2} = 200 \cdot 0,40 = 80 г m_s = 14 + 80 = 94 г m_r = 100 + 200 = 300 г \omega = \frac{94}{300} \cdot 100% \approx 31,33%"
+369b5ac8-42a7-4a5c-8782-509974ddafad,12,university,annotation,uk,non_hw_human/369b5ac8-42a7-4a5c-8782-509974ddafad_012.jpg,+17б,163,136,± 17б
+369b5ac8-42a7-4a5c-8782-509974ddafad,14,university,formula,uk,non_hw_human/369b5ac8-42a7-4a5c-8782-509974ddafad_014.jpg,3) 2Na + 2H_2O \to 2NaOH + H_2 \uparrow,696,80,"3) 1,2 Na + 2H2O → 2NaOH + H2↑"
+369b5ac8-42a7-4a5c-8782-509974ddafad,15,university,annotation,uk,non_hw_human/369b5ac8-42a7-4a5c-8782-509974ddafad_015.jpg,+23б,203,123,± 23б
+369b5ac8-42a7-4a5c-8782-509974ddafad,17,university,formula,uk,non_hw_human/369b5ac8-42a7-4a5c-8782-509974ddafad_017.jpg,2. 3NaOH + Al(OH)3 → Na3[Al(OH)6],843,64,2. 3NaOH + Al(OH)3 → Na3[Al(OH)6]
+369b5ac8-42a7-4a5c-8782-509974ddafad,19,university,formula,uk,non_hw_human/369b5ac8-42a7-4a5c-8782-509974ddafad_019.jpg,3. 2NaOH + H_2SO_4 \to Na_2SO_4 + 2H_2O,822,75,3. 2NaOH + H2SO4 → Na2SO4 + 2H2O
+369b5ac8-42a7-4a5c-8782-509974ddafad,20,university,annotation,uk,non_hw_human/369b5ac8-42a7-4a5c-8782-509974ddafad_020.jpg,Доп,87,48,Дом
+369b5ac8-42a7-4a5c-8782-509974ddafad,22,university,formula,uk,non_hw_human/369b5ac8-42a7-4a5c-8782-509974ddafad_022.jpg,4. Na_2SO_4 + BaCl_2 \to 2NaCl + BaSO_4 \downarrow,874,78,4. Na2SO4 + BaCl2 → 2NaCl + BaSO4↓
+369b5ac8-42a7-4a5c-8782-509974ddafad,23,university,annotation,uk,non_hw_human/369b5ac8-42a7-4a5c-8782-509974ddafad_023.jpg,Доп,82,42,Дом
+369b5ac8-42a7-4a5c-8782-509974ddafad,27,university,formula,uk,non_hw_human/369b5ac8-42a7-4a5c-8782-509974ddafad_027.jpg,CH_2 = CH_2 + Cl_2 \to CH_2Cl - CH_2Cl,715,76,CH2=CH2 + Cl2 → CH2Cl-CH2Cl
+369b5ac8-42a7-4a5c-8782-509974ddafad,29,university,formula,uk,non_hw_human/369b5ac8-42a7-4a5c-8782-509974ddafad_029.jpg,CH_2Cl - CH_2Cl + 2KOH(.) \to HC \equiv CH + 2KCl + 2H_2O тип: елемінація,1552,92,CH2Cl-CH2Cl + 2KOH(р) → HC≡CH + 2KCl + 2H2O тип: елімінація
+2a35bd24-d0cd-4974-89ac-42e21de368ec,0,university,formula,uk,non_hw_human/2a35bd24-d0cd-4974-89ac-42e21de368ec_000.jpg,IV a=b,206,88,IV a = b
+2a35bd24-d0cd-4974-89ac-42e21de368ec,1,university,formula,uk,non_hw_human/2a35bd24-d0cd-4974-89ac-42e21de368ec_001.jpg,(mod 6) ↔ 6 | (a-b),497,68,(mod 6) \iff 6 | (a - b)
+2a35bd24-d0cd-4974-89ac-42e21de368ec,2,university,formula,uk,non_hw_human/2a35bd24-d0cd-4974-89ac-42e21de368ec_002.jpg,"{0}={6, 12, 18}",341,62,"[0] = {6, 12, 18}"
+2a35bd24-d0cd-4974-89ac-42e21de368ec,3,university,formula,uk,non_hw_human/2a35bd24-d0cd-4974-89ac-42e21de368ec_003.jpg,"{1}={1, 7, 13}",319,60,"\sigma(1) = \{1, 7, 13\}"
+2a35bd24-d0cd-4974-89ac-42e21de368ec,4,university,formula,uk,non_hw_human/2a35bd24-d0cd-4974-89ac-42e21de368ec_004.jpg,"[2} = {2, 8, 14}",340,61,"[2] = {2, 8, 14}"
+2a35bd24-d0cd-4974-89ac-42e21de368ec,5,university,formula,uk,non_hw_human/2a35bd24-d0cd-4974-89ac-42e21de368ec_005.jpg,"[3] = {3, 9, 15}",331,68,"[3) = {3, 9, 15}"
+2a35bd24-d0cd-4974-89ac-42e21de368ec,6,university,formula,uk,non_hw_human/2a35bd24-d0cd-4974-89ac-42e21de368ec_006.jpg,"[4] ={4,10,16}",347,68,"[4] = {4, 10, 16}"
+2a35bd24-d0cd-4974-89ac-42e21de368ec,7,university,formula,uk,non_hw_human/2a35bd24-d0cd-4974-89ac-42e21de368ec_007.jpg,"[5] = {5, 11, 17}",347,75,"[5] = {5, 11, 17}"
+20f54e7b-fb31-4e6a-b91a-579da041a4bb,16,university,annotation,uk,non_hw_human/20f54e7b-fb31-4e6a-b91a-579da041a4bb_016.jpg,12.06.2025,247,74,12.06.2025
+06727fb9-6a4a-4294-83b3-e51b2b5bb61f,4,university,formula,uk,non_hw_human/06727fb9-6a4a-4294-83b3-e51b2b5bb61f_004.jpg,"\vec{AB} = B - A = (8, 0, -4)",610,103,"\vec{AB} = \vec{B} - \vec{A} = (8, 0, -4)"
+06727fb9-6a4a-4294-83b3-e51b2b5bb61f,5,university,formula,uk,non_hw_human/06727fb9-6a4a-4294-83b3-e51b2b5bb61f_005.jpg,"\vec{AC} = C - A = (6, 3, 4)",574,87,"\vec{AC} = C - A = (6, 3, 4)"
+06727fb9-6a4a-4294-83b3-e51b2b5bb61f,6,university,formula,uk,non_hw_human/06727fb9-6a4a-4294-83b3-e51b2b5bb61f_006.jpg,\vec{AB} \times \vec{AC} = \begin{vmatrix} i & j & k \\ 8 & 0 & -4 \\ 6 & 3 & 4 \end{vmatrix} = (-12)i - 56j + 24k,1128,210,\vec{AB} \times \vec{AC} = \begin{vmatrix} \mathbf{i} & \mathbf{j} & \mathbf{k} \\ 1 & 8 & 2 \\ 2 & 3 & 4 \end{vmatrix} = (12) \mathbf{i} - (56) \mathbf{j} + (24) \mathbf{k}
+06727fb9-6a4a-4294-83b3-e51b2b5bb61f,7,university,formula,uk,non_hw_human/06727fb9-6a4a-4294-83b3-e51b2b5bb61f_007.jpg,| \vec{AB} \times \vec{AC} | = \sqrt{(-12)^2 + (-56)^2 + 24^2} = \sqrt{144 + 3136 + 576} = \sqrt{3856},1583,255,| \vec{AB} \times \vec{AC} | = \sqrt{(-12)^2 + (-56)^2 + 24^2} = \sqrt{144 + 3136 + 576} = \sqrt{3856}
+06727fb9-6a4a-4294-83b3-e51b2b5bb61f,8,university,formula,uk,non_hw_human/06727fb9-6a4a-4294-83b3-e51b2b5bb61f_008.jpg,S_{\triangle ABC} = \frac{1}{2} |\vec{AB} \times \vec{AC}| = \frac{\sqrt{3856}}{2},821,137,S_{\Delta ABC} = \frac{1}{2} |\vec{AB} \times \vec{AC}| = \frac{\sqrt{3856}}{2}
+06727fb9-6a4a-4294-83b3-e51b2b5bb61f,9,university,formula,uk,non_hw_human/06727fb9-6a4a-4294-83b3-e51b2b5bb61f_009.jpg,\sqrt{3856} = 4 \sqrt{241},414,101,\sqrt{3856} = 4\sqrt{241}
+06727fb9-6a4a-4294-83b3-e51b2b5bb61f,10,university,formula,uk,non_hw_human/06727fb9-6a4a-4294-83b3-e51b2b5bb61f_010.jpg,\text{Відповідь: } S = 2\sqrt{241},672,129,Відповідь: S = 2\sqrt{241}
+36363478-873d-4bb5-bcfa-c963633cdabf,11,university,annotation,uk,non_hw_human/36363478-873d-4bb5-bcfa-c963633cdabf_011.jpg,10δ,91,48,10б
+36363478-873d-4bb5-bcfa-c963633cdabf,27,university,annotation,uk,non_hw_human/36363478-873d-4bb5-bcfa-c963633cdabf_027.jpg,106,111,70,10б
+36363478-873d-4bb5-bcfa-c963633cdabf,32,university,annotation,uk,non_hw_human/36363478-873d-4bb5-bcfa-c963633cdabf_032.jpg,5б,99,68,5б
+36363478-873d-4bb5-bcfa-c963633cdabf,33,university,annotation,uk,non_hw_human/36363478-873d-4bb5-bcfa-c963633cdabf_033.jpg,5б,99,68,5б
+36363478-873d-4bb5-bcfa-c963633cdabf,34,university,annotation,uk,non_hw_human/36363478-873d-4bb5-bcfa-c963633cdabf_034.jpg,5б,99,69,5 б
+36363478-873d-4bb5-bcfa-c963633cdabf,35,university,annotation,uk,non_hw_human/36363478-873d-4bb5-bcfa-c963633cdabf_035.jpg,5б,99,69,5б
+16d7ebbe-ada2-4c47-bff2-b8b755e18d23,17,university,annotation,uk,non_hw_human/16d7ebbe-ada2-4c47-bff2-b8b755e18d23_017.jpg,умов,80,38,умови
+1e1c8aaf-265f-4edb-a126-7146aaca7bc5,4,university,formula,uk,non_hw_human/1e1c8aaf-265f-4edb-a126-7146aaca7bc5_004.jpg,"m(HCl) = 182,5 г",323,59,"m(HCl) = 182,5 г"
+1e1c8aaf-265f-4edb-a126-7146aaca7bc5,5,university,formula,uk,non_hw_human/1e1c8aaf-265f-4edb-a126-7146aaca7bc5_005.jpg,V(H2O) = 300 мл =,387,58,V(H2O) = 300 мл =
+1e1c8aaf-265f-4edb-a126-7146aaca7bc5,6,university,annotation,uk,non_hw_human/1e1c8aaf-265f-4edb-a126-7146aaca7bc5_006.jpg,+ 20б.,142,117,+20б
+1e1c8aaf-265f-4edb-a126-7146aaca7bc5,7,university,formula,uk,non_hw_human/1e1c8aaf-265f-4edb-a126-7146aaca7bc5_007.jpg,= 300 г.,177,49,= 300 г.
+1e1c8aaf-265f-4edb-a126-7146aaca7bc5,11,university,formula,uk,non_hw_human/1e1c8aaf-265f-4edb-a126-7146aaca7bc5_011.jpg,Ca → CaO → Ca(OH)2 → CaCl2 → Ca(NO3)2 → Ca(NO2)2,1360,110,Ca → CaO → Ca(OH)2 → CaCl2 → Ca(NO3)2 → Ca(NO2)2
+1e1c8aaf-265f-4edb-a126-7146aaca7bc5,12,university,annotation,uk,non_hw_human/1e1c8aaf-265f-4edb-a126-7146aaca7bc5_012.jpg,± 18 б,158,147,± 18б
+1e1c8aaf-265f-4edb-a126-7146aaca7bc5,13,university,formula,uk,non_hw_human/1e1c8aaf-265f-4edb-a126-7146aaca7bc5_013.jpg,1) Ca → CaO,243,72,1) Ca → CaO
+1e1c8aaf-265f-4edb-a126-7146aaca7bc5,15,university,annotation,uk,non_hw_human/1e1c8aaf-265f-4edb-a126-7146aaca7bc5_015.jpg,+7 б,115,107,+ 7б
+1e1c8aaf-265f-4edb-a126-7146aaca7bc5,17,university,annotation,uk,non_hw_human/1e1c8aaf-265f-4edb-a126-7146aaca7bc5_017.jpg,кальцій,182,90,капсула
+1e1c8aaf-265f-4edb-a126-7146aaca7bc5,19,university,annotation,uk,non_hw_human/1e1c8aaf-265f-4edb-a126-7146aaca7bc5_019.jpg,кальцій,174,103,користь
+1e1c8aaf-265f-4edb-a126-7146aaca7bc5,20,university,formula,uk,non_hw_human/1e1c8aaf-265f-4edb-a126-7146aaca7bc5_020.jpg,3) Ca(OH)2 → CaCl2,521,70,3) Ca(OH)2 → CaCl2
+1e1c8aaf-265f-4edb-a126-7146aaca7bc5,23,university,formula,uk,non_hw_human/1e1c8aaf-265f-4edb-a126-7146aaca7bc5_023.jpg,ii) CaCl2 → Ca(NO3)2,506,96,4) CaCl2 → Ca(NO3)2
+1e1c8aaf-265f-4edb-a126-7146aaca7bc5,27,university,annotation,uk,non_hw_human/1e1c8aaf-265f-4edb-a126-7146aaca7bc5_027.jpg,ання кальцію,240,140,п-на кальцій
+1e1c8aaf-265f-4edb-a126-7146aaca7bc5,28,university,formula,uk,non_hw_human/1e1c8aaf-265f-4edb-a126-7146aaca7bc5_028.jpg,5) C(NO3)2 → Ca(NO2)2,595,102,5) C(NO3)2 → Ca(NO2)2
+1e1c8aaf-265f-4edb-a126-7146aaca7bc5,32,university,annotation,uk,non_hw_human/1e1c8aaf-265f-4edb-a126-7146aaca7bc5_032.jpg,± 20 б,157,167,± 20б
+1e1c8aaf-265f-4edb-a126-7146aaca7bc5,41,university,annotation,uk,non_hw_human/1e1c8aaf-265f-4edb-a126-7146aaca7bc5_041.jpg,ання,94,108,ачиння
+527dc47c-9055-4d21-a74f-f9faf258f6e9,13,university,annotation,uk,non_hw_human/527dc47c-9055-4d21-a74f-f9faf258f6e9_013.jpg,15б,124,113,15б
+527dc47c-9055-4d21-a74f-f9faf258f6e9,18,university,formula,uk,non_hw_human/527dc47c-9055-4d21-a74f-f9faf258f6e9_018.jpg,8. M‧V = P‧T,355,86,M \cdot V = P \cdot T
+527dc47c-9055-4d21-a74f-f9faf258f6e9,24,university,formula,uk,non_hw_human/527dc47c-9055-4d21-a74f-f9faf258f6e9_024.jpg,"Індекс цін зріс на 10% → P₁ = P₀ · 1,1",837,80,"Піднесемо ціну зрісша на 10% \rightarrow P_1 = P_0 \cdot 1,1"
+527dc47c-9055-4d21-a74f-f9faf258f6e9,26,university,formula,uk,non_hw_human/527dc47c-9055-4d21-a74f-f9faf258f6e9_026.jpg,M₁ = (P₁ ‧ T₁) / V₁,255,104,M_1 = \frac{p_1 \cdot T_1}{V_1}
+527dc47c-9055-4d21-a74f-f9faf258f6e9,27,university,formula,uk,non_hw_human/527dc47c-9055-4d21-a74f-f9faf258f6e9_027.jpg,"M_1 = \frac{(1,1 P_0) \cdot (1,3 T_0)}{0,9 V_0} = \frac{1,43 P_0 T_0}{0,9 V_0} \approx 1,589 \frac{P_0 T_0}{V_0}",1062,129,"M_1 = \frac{(1,1 P_0) \cdot (1,3 T_0)}{0,9 V_0} = \frac{1,43 P_0 T_0}{0,9 V_0} \approx 1,589 \frac{P_0 T_0}{V_0}"
+527dc47c-9055-4d21-a74f-f9faf258f6e9,30,university,annotation,uk,non_hw_human/527dc47c-9055-4d21-a74f-f9faf258f6e9_030.jpg,10б,123,81,10б
+527dc47c-9055-4d21-a74f-f9faf258f6e9,31,university,annotation,uk,non_hw_human/527dc47c-9055-4d21-a74f-f9faf258f6e9_031.jpg,5б,80,104,5б
+527dc47c-9055-4d21-a74f-f9faf258f6e9,32,university,annotation,uk,non_hw_human/527dc47c-9055-4d21-a74f-f9faf258f6e9_032.jpg,5б,80,70,5б
+527dc47c-9055-4d21-a74f-f9faf258f6e9,33,university,annotation,uk,non_hw_human/527dc47c-9055-4d21-a74f-f9faf258f6e9_033.jpg,5б,80,70,5б
+527dc47c-9055-4d21-a74f-f9faf258f6e9,34,university,annotation,uk,non_hw_human/527dc47c-9055-4d21-a74f-f9faf258f6e9_034.jpg,5б,80,71,55
+454381a8-1609-4e21-aa09-9b9db6228287,7,university,annotation,uk,non_hw_human/454381a8-1609-4e21-aa09-9b9db6228287_007.jpg,+25б,93,153,x25б.
+c30c3eba-5005-4a9b-9ebc-3c18d1d601d3,22,university,annotation,uk,non_hw_human/c30c3eba-5005-4a9b-9ebc-3c18d1d601d3_022.jpg,15 б,119,58,15б
+c30c3eba-5005-4a9b-9ebc-3c18d1d601d3,26,university,annotation,uk,non_hw_human/c30c3eba-5005-4a9b-9ebc-3c18d1d601d3_026.jpg,5б,85,82,56
+c30c3eba-5005-4a9b-9ebc-3c18d1d601d3,27,university,annotation,uk,non_hw_human/c30c3eba-5005-4a9b-9ebc-3c18d1d601d3_027.jpg,5б,84,82,56
+c30c3eba-5005-4a9b-9ebc-3c18d1d601d3,28,university,annotation,uk,non_hw_human/c30c3eba-5005-4a9b-9ebc-3c18d1d601d3_028.jpg,5б,84,82,56
+c30c3eba-5005-4a9b-9ebc-3c18d1d601d3,29,university,annotation,uk,non_hw_human/c30c3eba-5005-4a9b-9ebc-3c18d1d601d3_029.jpg,5б,85,83,56
+7ecc2865-8448-43a7-9d21-af475813b61a,12,university,annotation,other,non_hw_human/7ecc2865-8448-43a7-9d21-af475813b61a_012.jpg,158,133,82,15б
+59770255-4c15-4241-b1cf-7b5e58b44863,0,university,annotation,other,non_hw_human/59770255-4c15-4241-b1cf-7b5e58b44863_000.jpg,75,367,400,75
+59770255-4c15-4241-b1cf-7b5e58b44863,1,university,formula,other,non_hw_human/59770255-4c15-4241-b1cf-7b5e58b44863_001.jpg,\begin{pmatrix} 0 & 2 \\ -3 & 5 \end{pmatrix} \cdot X \cdot \begin{pmatrix} 2 & -1 \\ -4 & 3 \end{pmatrix} = \begin{pmatrix} 0 & 2 \\ 11 & 4 \end{pmatrix} \quad AXB = C,760,89,\begin{pmatrix} 0 & 2 \\ -3 & 5 \end{pmatrix} \cdot X \cdot \begin{pmatrix} 2 & -1 \\ 4 & 3 \end{pmatrix} = \begin{pmatrix} 0 & 2 \\ 11 & 4 \end{pmatrix} \quad A \times B = C
+59770255-4c15-4241-b1cf-7b5e58b44863,2,university,formula,other,non_hw_human/59770255-4c15-4241-b1cf-7b5e58b44863_002.jpg,X = A^{-1} C B,206,63,x = A^{-1} CB
+59770255-4c15-4241-b1cf-7b5e58b44863,3,university,formula,other,non_hw_human/59770255-4c15-4241-b1cf-7b5e58b44863_003.jpg,A = \begin{pmatrix} 0 & 2 \\ -3 & 5 \end{pmatrix} \quad \det A = 0 \cdot 5 - 2 \cdot (-3) = 6 \neq 0,787,77,A = \begin{pmatrix} 0 & 2 \\ -3 & 5 \end{pmatrix} \quad \det A = 0 \cdot 5 - 2 \cdot (-3) = 6 \neq 0
+59770255-4c15-4241-b1cf-7b5e58b44863,4,university,formula,other,non_hw_human/59770255-4c15-4241-b1cf-7b5e58b44863_004.jpg,A^{-1} = \frac{1}{\det A} \begin{pmatrix} d & -b \\ -c & a \end{pmatrix},397,97,A^{-1} = \frac{1}{det A} \begin{pmatrix} d & -b \\ -c & a \end{pmatrix}
+59770255-4c15-4241-b1cf-7b5e58b44863,5,university,formula,other,non_hw_human/59770255-4c15-4241-b1cf-7b5e58b44863_005.jpg,A^{-1} = \frac{1}{6} \begin{pmatrix} 5 & -2 \\ 3 & 0 \end{pmatrix},325,92,A^{-1} = \frac{1}{6} \begin{pmatrix} 5 & -2 \\ 3 & 0 \end{pmatrix}
+59770255-4c15-4241-b1cf-7b5e58b44863,6,university,formula,other,non_hw_human/59770255-4c15-4241-b1cf-7b5e58b44863_006.jpg,B = \begin{pmatrix} 2 & -1 \\ -4 & 3 \end{pmatrix} \quad det B = 2 \cdot 3 - (-1)(-4) = 6 - 4 = 2 \neq 0,924,84,B = \begin{pmatrix} 2 & -1 \\ 4 & 3 \end{pmatrix} \quad det B = 2 \cdot 3 - (-1) \cdot 4 = 6 - 4 = 2 \neq 0
+59770255-4c15-4241-b1cf-7b5e58b44863,7,university,formula,other,non_hw_human/59770255-4c15-4241-b1cf-7b5e58b44863_007.jpg,B^{-1} = \frac{1}{2} \begin{pmatrix} 3 & 1 \\ 4 & 2 \end{pmatrix},309,84,B^{-1} = \frac{1}{2} \begin{pmatrix} 3 & 1 \\ 4 & 2 \end{pmatrix}
+59770255-4c15-4241-b1cf-7b5e58b44863,8,university,formula,other,non_hw_human/59770255-4c15-4241-b1cf-7b5e58b44863_008.jpg,X = A^{-1} C B^{-1},255,60,X = A^{-1} C B^{-1}
+59770255-4c15-4241-b1cf-7b5e58b44863,9,university,formula,other,non_hw_human/59770255-4c15-4241-b1cf-7b5e58b44863_009.jpg,A^{-1} C = \frac{1}{6} \begin{pmatrix} 5 & -2 \\ 3 & 0 \end{pmatrix} \begin{pmatrix} 0 & 2 \\ 11 & 4 \end{pmatrix} = \frac{1}{6} \begin{pmatrix} -22 & 2 \\ 0 & 6 \end{pmatrix} = \begin{pmatrix} -\frac{11}{3} & \frac{1}{3} \\ 0 & 1 \end{pmatrix},1108,113,A^{-1} C = \frac{9}{6} \begin{pmatrix} 5 & -2 \\ 3 & 0 \end{pmatrix} \begin{pmatrix} 0 & 2 \\ 1 & 4 \end{pmatrix} = \frac{9}{6} \begin{pmatrix} -2 & 2 \\ 0 & 6 \end{pmatrix} = \begin{pmatrix} -\frac{9}{3} & \frac{9}{3} \\ 0 & 1 \end{pmatrix}
+59770255-4c15-4241-b1cf-7b5e58b44863,10,university,formula,other,non_hw_human/59770255-4c15-4241-b1cf-7b5e58b44863_010.jpg,X = \begin{pmatrix} -\frac{11}{3} & \frac{1}{3} \\ 0 & 1 \end{pmatrix} \frac{1}{2} \begin{pmatrix} 3 & 1 \\ 4 & 2 \end{pmatrix},497,104,X = \begin{pmatrix} -\frac{11}{3} & \frac{1}{3} \\ 0 & 1 \end{pmatrix} \frac{1}{2} \begin{pmatrix} 3 & 9 \\ 4 & 2 \end{pmatrix}
+59770255-4c15-4241-b1cf-7b5e58b44863,11,university,formula,other,non_hw_human/59770255-4c15-4241-b1cf-7b5e58b44863_011.jpg,X = \begin{pmatrix} -\frac{29}{6} & -\frac{9}{2} \\ 2 & 1 \end{pmatrix},338,140,X = \begin{pmatrix} -\frac{29}{6} & -\frac{9}{2} \\ 2 & 1 \end{pmatrix}
+d43735d2-b639-4fd0-a406-e680c448bfac,6,university,annotation,uk,non_hw_human/d43735d2-b639-4fd0-a406-e680c448bfac_006.jpg,10 б,103,93,10б
+d43735d2-b639-4fd0-a406-e680c448bfac,9,university,annotation,uk,non_hw_human/d43735d2-b639-4fd0-a406-e680c448bfac_009.jpg,5 б,89,67,5б
+d43735d2-b639-4fd0-a406-e680c448bfac,12,university,annotation,uk,non_hw_human/d43735d2-b639-4fd0-a406-e680c448bfac_012.jpg,5 б,85,55,5 б
+d43735d2-b639-4fd0-a406-e680c448bfac,13,university,annotation,uk,non_hw_human/d43735d2-b639-4fd0-a406-e680c448bfac_013.jpg,5 б,113,94,= b
+d43735d2-b639-4fd0-a406-e680c448bfac,15,university,annotation,uk,non_hw_human/d43735d2-b639-4fd0-a406-e680c448bfac_015.jpg,5 б,95,64,\sum 5
+d43735d2-b639-4fd0-a406-e680c448bfac,19,university,formula,uk,non_hw_human/d43735d2-b639-4fd0-a406-e680c448bfac_019.jpg,P = 1000 грн,317,74,P = 10 000 грн/ч
+d43735d2-b639-4fd0-a406-e680c448bfac,20,university,formula,uk,non_hw_human/d43735d2-b639-4fd0-a406-e680c448bfac_020.jpg,"r = 12% = 0,12",329,74,"r = 12% = 0,12"
+d43735d2-b639-4fd0-a406-e680c448bfac,22,university,formula,uk,non_hw_human/d43735d2-b639-4fd0-a406-e680c448bfac_022.jpg,n = 4 * 4 = 16 кварталів,560,69,n = 4 \cdot 4 = 16 квартир
+d43735d2-b639-4fd0-a406-e680c448bfac,24,university,formula,uk,non_hw_human/d43735d2-b639-4fd0-a406-e680c448bfac_024.jpg,S = P * (1 + б)^n,332,75,S = P \cdot (1 + 8)^n
+d43735d2-b639-4fd0-a406-e680c448bfac,26,university,formula,uk,non_hw_human/d43735d2-b639-4fd0-a406-e680c448bfac_026.jpg,"S = 1000 · (1,03)^16 = 16047",661,103,"S = 10000 \cdot (1,03)^{16} \approx 16047"
+d43735d2-b639-4fd0-a406-e680c448bfac,27,university,annotation,uk,non_hw_human/d43735d2-b639-4fd0-a406-e680c448bfac_027.jpg,20 б,144,88,20б
+9a92fe7b-ebb3-5a9a-9a2c-ef4918039ed1,3,school,formula,uk,non_hw_human/9a92fe7b-ebb3-5a9a-9a2c-ef4918039ed1_003.jpg,1 \frac{4}{9} + 3 \frac{2}{7} = (1 + 3) + (\frac{4^{)7}}{9} + \frac{2^{)9}}{7}) = 4 + \frac{28 + 18}{63} = 4 \frac{46}{63},2288,266,1) | \frac{4}{9} + 3\frac{2}{7} = (1 + 3) + (\frac{4^7}{9} + \frac{2^9}{7}) = 4 + \frac{28 + 18}{63} = 4\frac{46}{63}
+9a92fe7b-ebb3-5a9a-9a2c-ef4918039ed1,4,school,formula,uk,non_hw_human/9a92fe7b-ebb3-5a9a-9a2c-ef4918039ed1_004.jpg,2) 7 \frac{5}{12} + 1 \frac{3}{8} = (7 + 1) + (\frac{5}{12}^{\backslash 2} + \frac{3}{8}^{\backslash 3}) = 8 + \frac{10 + 9}{24} = 8 \frac{19}{24},2196,231,2) 7 \frac{5}{12} + 1 \frac{3}{8} = (7 + 1) + (\frac{5^2}{12} + \frac{3^3}{8}) = 8 + \frac{10 + 9}{24} = 8 \frac{19}{24}
+9a92fe7b-ebb3-5a9a-9a2c-ef4918039ed1,5,school,formula,uk,non_hw_human/9a92fe7b-ebb3-5a9a-9a2c-ef4918039ed1_005.jpg,3) 8 \frac{7}{20} + 4 \frac{19}{30} = (8 + 4) + (\frac{7}{20}^{|3} + \frac{19}{30}^{|2}) = 12 \frac{21 + 38}{60} =,2159,230,3) 8 \frac{7}{20} + 4 \frac{19}{30} = (8 + 4) + (\frac{7^3}{20} + \frac{19^2}{30}) = 12 \frac{21 + 38}{60} =
+9a92fe7b-ebb3-5a9a-9a2c-ef4918039ed1,6,school,formula,uk,non_hw_human/9a92fe7b-ebb3-5a9a-9a2c-ef4918039ed1_006.jpg,= 12 \frac{59}{60},340,191,= 12 \frac{59}{60}
+9a92fe7b-ebb3-5a9a-9a2c-ef4918039ed1,7,school,formula,uk,non_hw_human/9a92fe7b-ebb3-5a9a-9a2c-ef4918039ed1_007.jpg,4) 7 \frac{2}{25} + 1 \frac{7}{15} = (7 + 1) + (\frac{2^{|3}}{25} + \frac{7^{|5}}{15}) = 8 + \frac{6 + 35}{75} =,2271,229,4) 7\frac{2}{25} + 1\frac{7}{15} = (7 + 1) + (\frac{2\cdot3}{25} + \frac{7\cdot5}{5}) = 8 + \frac{6+35}{75} =
+9a92fe7b-ebb3-5a9a-9a2c-ef4918039ed1,8,school,formula,uk,non_hw_human/9a92fe7b-ebb3-5a9a-9a2c-ef4918039ed1_008.jpg,= 8 \frac{41}{75},282,216,= 8 \frac{41}{75}
+9a92fe7b-ebb3-5a9a-9a2c-ef4918039ed1,10,school,formula,uk,non_hw_human/9a92fe7b-ebb3-5a9a-9a2c-ef4918039ed1_010.jpg,1) 7 - 5 \frac{2}{17} = \frac{17}{17} - 5 \frac{2}{17} = (6 - 5) + (\frac{17}{17} - \frac{2}{17}) = 1 \frac{15}{17},2438,259,1) 7 - 5 \frac{2}{17} = \frac{17}{17} - 5 \frac{2}{17} = (6 - 5) + (\frac{17}{17} - \frac{2}{17}) = 1 \frac{15}{17}
+f336d505-6afb-590f-b455-37f718bd8e9a,1,school,formula,uk,non_hw_human/f336d505-6afb-590f-b455-37f718bd8e9a_001.jpg,3x - 4y + 12 = 0,461,98,3x - 4y + 12 = 0
+f336d505-6afb-590f-b455-37f718bd8e9a,4,school,formula,uk,non_hw_human/f336d505-6afb-590f-b455-37f718bd8e9a_004.jpg,3x + 12 = 0,334,84,3x + 12 = 0
+f336d505-6afb-590f-b455-37f718bd8e9a,6,school,formula,uk,non_hw_human/f336d505-6afb-590f-b455-37f718bd8e9a_006.jpg,3х^2 = -12,294,87,3x = -12
+f336d505-6afb-590f-b455-37f718bd8e9a,7,school,formula,uk,non_hw_human/f336d505-6afb-590f-b455-37f718bd8e9a_007.jpg,AB^2 = AD^2 + B,417,102,AB^2 = AO^2 + OB^2
+f336d505-6afb-590f-b455-37f718bd8e9a,8,school,formula,uk,non_hw_human/f336d505-6afb-590f-b455-37f718bd8e9a_008.jpg,x = -4,237,80,x = -4
+f336d505-6afb-590f-b455-37f718bd8e9a,9,school,formula,uk,non_hw_human/f336d505-6afb-590f-b455-37f718bd8e9a_009.jpg,AB = 5 см,377,89,KB = 5 см
+f336d505-6afb-590f-b455-37f718bd8e9a,10,school,formula,uk,non_hw_human/f336d505-6afb-590f-b455-37f718bd8e9a_010.jpg,-4y+12=0,366,105,-4y + 12 = 0
+f336d505-6afb-590f-b455-37f718bd8e9a,12,school,formula,uk,non_hw_human/f336d505-6afb-590f-b455-37f718bd8e9a_012.jpg,-4y = -12,307,100,-4y = -12
+f336d505-6afb-590f-b455-37f718bd8e9a,13,school,formula,uk,non_hw_human/f336d505-6afb-590f-b455-37f718bd8e9a_013.jpg,y = 3,163,125,y = 3
+f336d505-6afb-590f-b455-37f718bd8e9a,16,school,formula,uk,non_hw_human/f336d505-6afb-590f-b455-37f718bd8e9a_016.jpg,1) (x-1)/(-2-1) = (y+3)/(-4+3),529,169,1) \frac{x-1}{2-1} = \frac{4+3}{4+3}
+f336d505-6afb-590f-b455-37f718bd8e9a,17,school,formula,uk,non_hw_human/f336d505-6afb-590f-b455-37f718bd8e9a_017.jpg,x-1 / -3 = 4+3 / -6,512,212,\frac{x-1}{-3} = \frac{4+3}{-6}
+f336d505-6afb-590f-b455-37f718bd8e9a,18,school,formula,uk,non_hw_human/f336d505-6afb-590f-b455-37f718bd8e9a_018.jpg,2) (x-3)/0 = (y-5)/(10-5),719,189,2) \frac{x-3}{0} = \frac{9-5}{10-5}
+f336d505-6afb-590f-b455-37f718bd8e9a,19,school,formula,uk,non_hw_human/f336d505-6afb-590f-b455-37f718bd8e9a_019.jpg,x-3/0 = y-5/-15,682,259,\frac{x-3}{0} = \frac{9-5}{-15}
+f336d505-6afb-590f-b455-37f718bd8e9a,21,school,formula,uk,non_hw_human/f336d505-6afb-590f-b455-37f718bd8e9a_021.jpg,4x-3y=12,465,138,4x - 3y = 12
+f336d505-6afb-590f-b455-37f718bd8e9a,22,school,formula,uk,non_hw_human/f336d505-6afb-590f-b455-37f718bd8e9a_022.jpg,-3y = 12,387,145,-3y = 12
+f336d505-6afb-590f-b455-37f718bd8e9a,23,school,formula,uk,non_hw_human/f336d505-6afb-590f-b455-37f718bd8e9a_023.jpg,4x = 12,340,179,4x = 12
+f336d505-6afb-590f-b455-37f718bd8e9a,24,school,formula,uk,non_hw_human/f336d505-6afb-590f-b455-37f718bd8e9a_024.jpg,x=3 A(0;4) i B(3;0),1204,172,x = 3 A(0; 4) i B(3; 0)
+2a40e968-9d79-5272-9e10-4c3d1eeabcd6,0,school,printed,uk,non_hw_human/2a40e968-9d79-5272-9e10-4c3d1eeabcd6_000.jpg,217,42,25,217
+2a40e968-9d79-5272-9e10-4c3d1eeabcd6,1,school,annotation,uk,non_hw_human/2a40e968-9d79-5272-9e10-4c3d1eeabcd6_001.jpg,1.04.,60,27,1.04.
+e86a317d-5cd6-546c-8cfd-41dde7029e47,0,school,printed,uk,non_hw_human/e86a317d-5cd6-546c-8cfd-41dde7029e47_000.jpg,"§ 43. Плауни, хвощі, папороті",959,135,"5 43. Плауни, хвощі, папороті"
+e86a317d-5cd6-546c-8cfd-41dde7029e47,5,school,table,uk,non_hw_human/e86a317d-5cd6-546c-8cfd-41dde7029e47_005.jpg,"Ознака | Мохи | Голонасінні | Квіткові
+Вегетативні органи | Листки Стебла Ризоїди | Насінини | Корінь Пагін ||Папороті|Пагін видозмінений корінь Псевдолистки [войі ||Шишка (стробіли) шишкоягоди, насіння|| Насінина Квітка Плід || Генеративні органи|Спорангії зі статевими клітинами|Шишки (стробіли) шишкоягоди, насіння|Насінина Квітка Плід || Зібрання спорангіїв (соруси) на нижньому боці листка. Заросток|||",2959,3381,"Ознака | Мохи | Попоасінні | Квіткові
+Вегетативні органи | Листки Стебла Ризоїди | Насіння | Корінь Пагін
+Папоротні | Пагін видозмінений корінь Псевдостебла вагі | споро- шишки (спорофіли) шишкоягоди, насіння | Насіння Квітка Плід
+Генеративні органи | Спорангії зі статевими клітинами | Шишки (стробіли) шишкоягоди, насіння | Насіння Квітка Плід
+Зібрання спор- тигів (споруси) на нижньому боці листка. Заросток"
+e86a317d-5cd6-546c-8cfd-41dde7029e47,6,school,printed,uk,non_hw_human/e86a317d-5cd6-546c-8cfd-41dde7029e47_006.jpg,162,110,74,162
+47b868de-781c-51be-ae11-a815206e83fe,3,school,formula,uk,non_hw_human/47b868de-781c-51be-ae11-a815206e83fe_003.jpg,1) \ 25 \cdot 4 \cdot 17 = 1700;,705,75,1) 25 \cdot 4 \cdot 17 = 1700;
+47b868de-781c-51be-ae11-a815206e83fe,4,school,formula,uk,non_hw_human/47b868de-781c-51be-ae11-a815206e83fe_004.jpg,2) 20 \cdot 5 \cdot 137 = 13700;,773,83,2) 20 \cdot 5 \cdot 137 = 13700;
+47b868de-781c-51be-ae11-a815206e83fe,5,school,formula,uk,non_hw_human/47b868de-781c-51be-ae11-a815206e83fe_005.jpg,3) 6 \cdot 5 \cdot 39 = 1170,594,75,3) 6 \cdot 5 \cdot 39 = 1170
+56d96a9d-f296-5879-a21c-0bc56e0a13be,2,school,formula,uk,non_hw_human/56d96a9d-f296-5879-a21c-0bc56e0a13be_002.jpg,1) x + 12605 = 17700,824,84,1) x + 12665 = 17700
+56d96a9d-f296-5879-a21c-0bc56e0a13be,3,school,formula,uk,non_hw_human/56d96a9d-f296-5879-a21c-0bc56e0a13be_003.jpg,x = 17700 - 12605,714,81,x = 17700 - 12605
+56d96a9d-f296-5879-a21c-0bc56e0a13be,4,school,formula,uk,non_hw_human/56d96a9d-f296-5879-a21c-0bc56e0a13be_004.jpg,x = 5095,323,81,x = 5095
+56d96a9d-f296-5879-a21c-0bc56e0a13be,5,school,formula,uk,non_hw_human/56d96a9d-f296-5879-a21c-0bc56e0a13be_005.jpg,5095 + 12605 = 17700,897,86,5095 + 12605 = 17700
+56d96a9d-f296-5879-a21c-0bc56e0a13be,6,school,formula,uk,non_hw_human/56d96a9d-f296-5879-a21c-0bc56e0a13be_006.jpg,2) 31409 + y = 47002,827,100,2) 31409 + y = 47002
+56d96a9d-f296-5879-a21c-0bc56e0a13be,7,school,formula,uk,non_hw_human/56d96a9d-f296-5879-a21c-0bc56e0a13be_007.jpg,y = 47002 - 31409,743,81,y = 47 002 - 31409
+56d96a9d-f296-5879-a21c-0bc56e0a13be,8,school,formula,uk,non_hw_human/56d96a9d-f296-5879-a21c-0bc56e0a13be_008.jpg,y = 15593,396,98,y = 15593
+56d96a9d-f296-5879-a21c-0bc56e0a13be,9,school,formula,uk,non_hw_human/56d96a9d-f296-5879-a21c-0bc56e0a13be_009.jpg,31409 - 15593 = 47002,949,95,31409 - 15593 = 47002
+56d96a9d-f296-5879-a21c-0bc56e0a13be,10,school,formula,uk,non_hw_human/56d96a9d-f296-5879-a21c-0bc56e0a13be_010.jpg,3) k - 15391 = 45497,755,86,3) k - 15391 = 45998
+56d96a9d-f296-5879-a21c-0bc56e0a13be,11,school,formula,uk,non_hw_human/56d96a9d-f296-5879-a21c-0bc56e0a13be_011.jpg,k = 45497 + 15391,705,86,k = 45497 + 15391
+56d96a9d-f296-5879-a21c-0bc56e0a13be,12,school,formula,uk,non_hw_human/56d96a9d-f296-5879-a21c-0bc56e0a13be_012.jpg,k = 60888,403,85,n = 60888
+56d96a9d-f296-5879-a21c-0bc56e0a13be,13,school,formula,uk,non_hw_human/56d96a9d-f296-5879-a21c-0bc56e0a13be_013.jpg,60888 - 15391 = 45491,972,108,60888 - 15391 = 45497
+56d96a9d-f296-5879-a21c-0bc56e0a13be,14,school,formula,uk,non_hw_human/56d96a9d-f296-5879-a21c-0bc56e0a13be_014.jpg,4) 12398 - p = 4597,787,117,4) 12398 - p = 4597
+56d96a9d-f296-5879-a21c-0bc56e0a13be,15,school,formula,uk,non_hw_human/56d96a9d-f296-5879-a21c-0bc56e0a13be_015.jpg,P = 12398 - 4597,668,100,p = 12398 - 4597
+56d96a9d-f296-5879-a21c-0bc56e0a13be,16,school,formula,uk,non_hw_human/56d96a9d-f296-5879-a21c-0bc56e0a13be_016.jpg,p = 7801,383,97,p = 7801
+56d96a9d-f296-5879-a21c-0bc56e0a13be,17,school,formula,uk,non_hw_human/56d96a9d-f296-5879-a21c-0bc56e0a13be_017.jpg,12398 - 7801 = 4597,875,121,12398 - 7801 = 4597
+e2c323ed-9bb2-5bb8-b2f3-33d2a5a8e82b,5,school,formula,uk,non_hw_human/e2c323ed-9bb2-5bb8-b2f3-33d2a5a8e82b_005.jpg,p = 10⁵ Na,444,207,p = 10^5 Па
+e2c323ed-9bb2-5bb8-b2f3-33d2a5a8e82b,6,school,formula,uk,non_hw_human/e2c323ed-9bb2-5bb8-b2f3-33d2a5a8e82b_006.jpg,p = pgh,591,218,p = \rho g h
+e2c323ed-9bb2-5bb8-b2f3-33d2a5a8e82b,7,school,formula,uk,non_hw_human/e2c323ed-9bb2-5bb8-b2f3-33d2a5a8e82b_007.jpg,ρ = 10 N/m,402,212,g = 10 \frac{H}{H}
+e2c323ed-9bb2-5bb8-b2f3-33d2a5a8e82b,8,school,formula,uk,non_hw_human/e2c323ed-9bb2-5bb8-b2f3-33d2a5a8e82b_008.jpg,h = p / p g = 10⁵ / 10³ ‧ 10 = 10 (м),1307,337,h = \frac{p}{\rho g} = \frac{10^5}{10^3 \cdot 10} = 10 (m)
+e2c323ed-9bb2-5bb8-b2f3-33d2a5a8e82b,14,school,formula,uk,non_hw_human/e2c323ed-9bb2-5bb8-b2f3-33d2a5a8e82b_014.jpg,F = p S.,323,176,F = p S
+e2c323ed-9bb2-5bb8-b2f3-33d2a5a8e82b,15,school,formula,uk,non_hw_human/e2c323ed-9bb2-5bb8-b2f3-33d2a5a8e82b_015.jpg,p_c = \frac{p_{min} + p_{max}}{2} = \frac{1}{2} p \rho a,1467,305,p_c = \frac{p_{min} + p_{max}}{2} = \frac{1}{2} p g a
+e2c323ed-9bb2-5bb8-b2f3-33d2a5a8e82b,16,school,formula,uk,non_hw_human/e2c323ed-9bb2-5bb8-b2f3-33d2a5a8e82b_016.jpg,p_g = p \rho a,549,212,p_q = pS a
+e2c323ed-9bb2-5bb8-b2f3-33d2a5a8e82b,17,school,formula,uk,non_hw_human/e2c323ed-9bb2-5bb8-b2f3-33d2a5a8e82b_017.jpg,F_1 = p_c S_1 = \frac{1}{2} \rho g a S_1 \quad Г_2 = p_g S_2 = \rho g a S_2,2208,296,F_1 = p_c S_1 = \frac{1}{2} \rho g a S_1 \quad F_2 = p_d S_2 = \rho g a S_2
+e2c323ed-9bb2-5bb8-b2f3-33d2a5a8e82b,18,school,formula,uk,non_hw_human/e2c323ed-9bb2-5bb8-b2f3-33d2a5a8e82b_018.jpg,S₁ = S₂,348,168,S_1 = S_2
+e2c323ed-9bb2-5bb8-b2f3-33d2a5a8e82b,19,school,formula,uk,non_hw_human/e2c323ed-9bb2-5bb8-b2f3-33d2a5a8e82b_019.jpg,\frac{F_2}{F_1} = \frac{p g a S_2}{\frac{1}{2} p g a S_1} = 2,1083,431,\frac{F_2}{F_1} = \frac{\rho g a S_2}{\frac{1}{2} \rho g a S_1} = 2
+c5c8da74-b98f-5455-a24c-853a4103a52a,5,school,formula,uk,non_hw_human/c5c8da74-b98f-5455-a24c-853a4103a52a_005.jpg,"2) 18,4 · 3,4 = 62,56 (км)",1308,130,"2) 18,4 \cdot 3,4 = 62,56 (км)"
+c5c8da74-b98f-5455-a24c-853a4103a52a,18,school,formula,uk,non_hw_human/c5c8da74-b98f-5455-a24c-853a4103a52a_018.jpg,"2) 281,88 - 167,4 = 114,48 (грн) - коштує",2595,178,"2) 281,88 - 167,4 = 114,48 (грн) - коштує"
+dd5c5d50-8562-5456-bc11-1f257c2f66c5,5,school,formula,other,non_hw_human/dd5c5d50-8562-5456-bc11-1f257c2f66c5_005.jpg,n2=v1/v2,586,250,n = \frac{v_1}{v_2}
+dd5c5d50-8562-5456-bc11-1f257c2f66c5,7,school,formula,other,non_hw_human/dd5c5d50-8562-5456-bc11-1f257c2f66c5_007.jpg,sin l/sin у=v1/v2 ~ k/sqrt(k),989,250,\frac{sin \alpha}{sin \beta} = \frac{v_1}{v_2}
+dd5c5d50-8562-5456-bc11-1f257c2f66c5,8,school,formula,uk,non_hw_human/dd5c5d50-8562-5456-bc11-1f257c2f66c5_008.jpg,c/5 ~ n 1/11 ~ g u a o l u m w l u y,640,256,n = \frac{c}{15}
+dd5c5d50-8562-5456-bc11-1f257c2f66c5,9,school,formula,uk,non_hw_human/dd5c5d50-8562-5456-bc11-1f257c2f66c5_009.jpg,sin a o= 1/11,849,290,sin a = \frac{1}{11}
+c62d730f-2e6b-5d50-8a62-b918bb6b730d,8,school,formula,uk,non_hw_human/c62d730f-2e6b-5d50-8a62-b918bb6b730d_008.jpg,(2028-216):4+26910:(25+1)=1812:4+26910:26=453+1(0)35=1488.,2408,152,(2028 - 216) : 4 + 26910 : (25 + 1) = 1812 : 4 + 26910 : 26 = 453 + 135 = 1488.
+094d93ec-8990-576e-8696-3e00651c3a27,2,school,formula,uk,non_hw_human/094d93ec-8990-576e-8696-3e00651c3a27_002.jpg,5*4=20,239,85,6 \cdot 4 = 20
+094d93ec-8990-576e-8696-3e00651c3a27,10,school,formula,uk,non_hw_human/094d93ec-8990-576e-8696-3e00651c3a27_010.jpg,4*3*2*1=12*2=24,533,72,4 \cdot 3 \cdot 2 \cdot 1 = 12 \cdot 2 = 24
+094d93ec-8990-576e-8696-3e00651c3a27,14,school,formula,uk,non_hw_human/094d93ec-8990-576e-8696-3e00651c3a27_014.jpg,5=8=13,255,66,5 + 8 = 13
+094d93ec-8990-576e-8696-3e00651c3a27,17,school,formula,uk,non_hw_human/094d93ec-8990-576e-8696-3e00651c3a27_017.jpg,5*8=40,227,71,5 \cdot 8 = 40
+b48ccdf7-033c-5702-89e1-bdcd55febd4b,0,school,formula,uk,non_hw_human/b48ccdf7-033c-5702-89e1-bdcd55febd4b_000.jpg,5*0 =,255,178,"5 \cdot 0,0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+b48ccdf7-033c-5702-89e1-bdcd55febd4b,1,school,formula,uk,non_hw_human/b48ccdf7-033c-5702-89e1-bdcd55febd4b_001.jpg,9. а = 2019,816,171,9. a = 2019
+b48ccdf7-033c-5702-89e1-bdcd55febd4b,2,school,formula,uk,non_hw_human/b48ccdf7-033c-5702-89e1-bdcd55febd4b_002.jpg,((4√а - 4) / (4√а + 4) + (4√а +4) / (4√а - 4)) ⋅ (√а - 16) / (64 + 4√а) =,2105,346,( \frac{\sqrt[4]{Q}-4}{\sqrt[4]{Q}+4} + \frac{\sqrt[4]{Q}+4}{\sqrt[4]{Q}-4} ) \cdot \frac{\sqrt{Q}-16}{64+4\sqrt{Q}} =
+b48ccdf7-033c-5702-89e1-bdcd55febd4b,3,school,formula,uk,non_hw_human/b48ccdf7-033c-5702-89e1-bdcd55febd4b_003.jpg,= ((4√а - 4)^2 + (4√а + 4)^2) / (4√а + 4)(4√а - 4) ⋅ (√а - 16) / (64 + 4√а) =,1938,359,= \frac{(\sqrt[4]{Q}-4)^2+(\sqrt[4]{Q}+4)^2}{(\sqrt[4]{Q}+4)(\sqrt[4]{Q}-4)} \cdot \frac{\sqrt{Q}-16}{64+4\sqrt{Q}}
+b48ccdf7-033c-5702-89e1-bdcd55febd4b,4,school,formula,uk,non_hw_human/b48ccdf7-033c-5702-89e1-bdcd55febd4b_004.jpg,= ((4√а)^2 - + 16 + (4√а)^2 + + 16) / ((4√а)^2 - 16) ⋅,2053,346,= \frac{(4\sqrt{Q})^2 - 8\sqrt{Q} + 16 + (4\sqrt{Q})^2 + 8\sqrt{Q} + 16}{(4\sqrt{Q})^2 - 16}
+b48ccdf7-033c-5702-89e1-bdcd55febd4b,5,school,formula,uk,non_hw_human/b48ccdf7-033c-5702-89e1-bdcd55febd4b_005.jpg,1/tg π/7 =,244,319,tg \frac{\pi}{7} =
+b48ccdf7-033c-5702-89e1-bdcd55febd4b,6,school,formula,uk,non_hw_human/b48ccdf7-033c-5702-89e1-bdcd55febd4b_006.jpg,⋅ (√а - 16) / (64 + 4√а) = (2√а + 32) / ⋅ / 2(32 + 2√а) =,2227,314,\cdot \frac{\sqrt{2}-16}{64+4\sqrt{2}} = \frac{2\sqrt{2}+32}{\sqrt{2}-16} \cdot \frac{\sqrt{2}-16}{2(32+2\sqrt{2})} =
+b48ccdf7-033c-5702-89e1-bdcd55febd4b,7,school,formula,uk,non_hw_human/b48ccdf7-033c-5702-89e1-bdcd55febd4b_007.jpg,"= 1/2 = 0,5",886,243,"= \frac{1}{2} = 0,5"
+b48ccdf7-033c-5702-89e1-bdcd55febd4b,10,school,formula,uk,non_hw_human/b48ccdf7-033c-5702-89e1-bdcd55febd4b_010.jpg,1. I - 2/3,709,197,1. I - \frac{2}{9}
+b48ccdf7-033c-5702-89e1-bdcd55febd4b,12,school,formula,uk,non_hw_human/b48ccdf7-033c-5702-89e1-bdcd55febd4b_012.jpg,II - 1/3,532,217,II - \frac{1}{3}
+b48ccdf7-033c-5702-89e1-bdcd55febd4b,16,school,formula,uk,non_hw_human/b48ccdf7-033c-5702-89e1-bdcd55febd4b_016.jpg,2. 4^(2х - 3) = 16,942,201,2. 4^{2x-3} = 16
+b48ccdf7-033c-5702-89e1-bdcd55febd4b,17,school,formula,uk,non_hw_human/b48ccdf7-033c-5702-89e1-bdcd55febd4b_017.jpg,4^(2х - 3) = 4^2,769,217,4^{2x-3} = 4^2
+b48ccdf7-033c-5702-89e1-bdcd55febd4b,18,school,formula,uk,non_hw_human/b48ccdf7-033c-5702-89e1-bdcd55febd4b_018.jpg,"2x - 3 = 2, 2х = 5,",1372,216,2x - 3 = 2
+55411e45-5a5b-535b-a62e-fb31a8e652e3,6,school,formula,other,non_hw_human/55411e45-5a5b-535b-a62e-fb31a8e652e3_006.jpg,4. y=5x-2,366,112,4 y - 5x - 2
+55411e45-5a5b-535b-a62e-fb31a8e652e3,8,school,formula,other,non_hw_human/55411e45-5a5b-535b-a62e-fb31a8e652e3_008.jpg,y=5*3-2,364,84,y = 5 \cdot 5 - 2
+55411e45-5a5b-535b-a62e-fb31a8e652e3,9,school,formula,other,non_hw_human/55411e45-5a5b-535b-a62e-fb31a8e652e3_009.jpg,y=15-2,317,89,y = 15 - 2
+55411e45-5a5b-535b-a62e-fb31a8e652e3,10,school,formula,other,non_hw_human/55411e45-5a5b-535b-a62e-fb31a8e652e3_010.jpg,y=13,244,91,y = 13
+55411e45-5a5b-535b-a62e-fb31a8e652e3,11,school,formula,other,non_hw_human/55411e45-5a5b-535b-a62e-fb31a8e652e3_011.jpg,5. 7a+2a=360,513,128,5. 7a + 2a = 360
+55411e45-5a5b-535b-a62e-fb31a8e652e3,12,school,formula,other,non_hw_human/55411e45-5a5b-535b-a62e-fb31a8e652e3_012.jpg,9a=360,328,95,9a = 360
+55411e45-5a5b-535b-a62e-fb31a8e652e3,13,school,formula,uk,non_hw_human/55411e45-5a5b-535b-a62e-fb31a8e652e3_013.jpg,360/90=40,408,102,560 : 90 = 40
+55411e45-5a5b-535b-a62e-fb31a8e652e3,14,school,formula,other,non_hw_human/55411e45-5a5b-535b-a62e-fb31a8e652e3_014.jpg,a=40,217,79,a = 40
+55411e45-5a5b-535b-a62e-fb31a8e652e3,17,school,formula,uk,non_hw_human/55411e45-5a5b-535b-a62e-fb31a8e652e3_017.jpg,2) 80-10=70(км/год),713,144,2180-10=70км/год
+55411e45-5a5b-535b-a62e-fb31a8e652e3,18,school,formula,other,non_hw_human/55411e45-5a5b-535b-a62e-fb31a8e652e3_018.jpg,7. (329 + х) -519=832,669,117,7. (329 + x) - 519 = 832
+55411e45-5a5b-535b-a62e-fb31a8e652e3,19,school,formula,other,non_hw_human/55411e45-5a5b-535b-a62e-fb31a8e652e3_019.jpg,329+х=832+519,617,104,329 + x = 832 + 519
+55411e45-5a5b-535b-a62e-fb31a8e652e3,20,school,formula,uk,non_hw_human/55411e45-5a5b-535b-a62e-fb31a8e652e3_020.jpg,329+х=1351,545,85,320 + x = 1351
+55411e45-5a5b-535b-a62e-fb31a8e652e3,21,school,formula,other,non_hw_human/55411e45-5a5b-535b-a62e-fb31a8e652e3_021.jpg,х=1351-329,553,102,x = 1351 - 329
+55411e45-5a5b-535b-a62e-fb31a8e652e3,22,school,formula,other,non_hw_human/55411e45-5a5b-535b-a62e-fb31a8e652e3_022.jpg,х=1022,355,92,x = 1022
+55411e45-5a5b-535b-a62e-fb31a8e652e3,23,school,formula,uk,non_hw_human/55411e45-5a5b-535b-a62e-fb31a8e652e3_023.jpg,8. (1203400-875992): 76+614*309,1389,141,8. (1203400 - 875992) : 76 + 614 \cdot 309
+55411e45-5a5b-535b-a62e-fb31a8e652e3,24,school,formula,uk,non_hw_human/55411e45-5a5b-535b-a62e-fb31a8e652e3_024.jpg,1) 1203400-875992=327408,1196,130,1) 1203400 - 875992 = 327408
+55411e45-5a5b-535b-a62e-fb31a8e652e3,25,school,formula,uk,non_hw_human/55411e45-5a5b-535b-a62e-fb31a8e652e3_025.jpg,2) 327408 : 76 = 4308,901,121,2) 327408 : 76 = 4308
+55411e45-5a5b-535b-a62e-fb31a8e652e3,26,school,formula,uk,non_hw_human/55411e45-5a5b-535b-a62e-fb31a8e652e3_026.jpg,3)614*309= 189726,916,116,3) 6 + 4 \cdot 309 = 189726
+55411e45-5a5b-535b-a62e-fb31a8e652e3,27,school,formula,uk,non_hw_human/55411e45-5a5b-535b-a62e-fb31a8e652e3_027.jpg,4) 4308+189726=194034,1181,140,4) 4308 + 189726 = 194034
+55411e45-5a5b-535b-a62e-fb31a8e652e3,29,school,formula,uk,non_hw_human/55411e45-5a5b-535b-a62e-fb31a8e652e3_029.jpg,3) 560 :70=8 (год),650,152,3) 1560 : 70 = 8 (год)
+527f12c0-43dc-5593-8b4b-426229bf482f,0,school,formula,other,non_hw_human/527f12c0-43dc-5593-8b4b-426229bf482f_000.jpg,1) y = -x^2 + 1,207,91,1) y = -x^2 + 1
+527f12c0-43dc-5593-8b4b-426229bf482f,1,school,formula,uk,non_hw_human/527f12c0-43dc-5593-8b4b-426229bf482f_001.jpg,2) y = -x^2 - 2,191,74,2) y = -x^2 - 2
+927c2e97-0b95-5031-81af-7cd0012ca811,3,school,formula,uk,non_hw_human/927c2e97-0b95-5031-81af-7cd0012ca811_003.jpg,"25% = 0,25",497,165,"25% = 0,25"
+927c2e97-0b95-5031-81af-7cd0012ca811,4,school,formula,uk,non_hw_human/927c2e97-0b95-5031-81af-7cd0012ca811_004.jpg,"1) 50 : 0,25 = 200",745,179,"1) 50 : 0,25 = 200"
+927c2e97-0b95-5031-81af-7cd0012ca811,5,school,formula,uk,non_hw_human/927c2e97-0b95-5031-81af-7cd0012ca811_005.jpg,"38% = 0,38",497,165,"38% = 0,38"
+927c2e97-0b95-5031-81af-7cd0012ca811,6,school,formula,uk,non_hw_human/927c2e97-0b95-5031-81af-7cd0012ca811_006.jpg,"2) 95 : 0,38 = 250",702,165,"2) 95 : 0,38 = 250"
+927c2e97-0b95-5031-81af-7cd0012ca811,7,school,formula,uk,non_hw_human/927c2e97-0b95-5031-81af-7cd0012ca811_007.jpg,"42 % = 0,42",525,178,"42% = 0,42"
+927c2e97-0b95-5031-81af-7cd0012ca811,8,school,formula,uk,non_hw_human/927c2e97-0b95-5031-81af-7cd0012ca811_008.jpg,"3) 31,5 : 0,42 = 75",760,174,"3) 31,5 : 0,42 = 75"
+927c2e97-0b95-5031-81af-7cd0012ca811,9,school,formula,uk,non_hw_human/927c2e97-0b95-5031-81af-7cd0012ca811_009.jpg,"107,4% = 10,74",754,178,"107,4% = 10,74"
+927c2e97-0b95-5031-81af-7cd0012ca811,10,school,formula,uk,non_hw_human/927c2e97-0b95-5031-81af-7cd0012ca811_010.jpg,"4) 375,9 : 10,74 = 35",948,178,"4) 375,9 : 10,74 = 35"
+927c2e97-0b95-5031-81af-7cd0012ca811,11,school,formula,uk,non_hw_human/927c2e97-0b95-5031-81af-7cd0012ca811_011.jpg,"24,5% = 2,45",609,178,"24,5% = 2,45"
+927c2e97-0b95-5031-81af-7cd0012ca811,12,school,formula,uk,non_hw_human/927c2e97-0b95-5031-81af-7cd0012ca811_012.jpg,"5) 147 : 2,45 = 60",799,178,"5) 147 : 2,45 = 60"
+927c2e97-0b95-5031-81af-7cd0012ca811,13,school,formula,uk,non_hw_human/927c2e97-0b95-5031-81af-7cd0012ca811_013.jpg,"6) 0,08 : 20 = 0,4",692,178,"6) 0,08 : 0,2 = 0,4"
+927c2e97-0b95-5031-81af-7cd0012ca811,14,school,formula,uk,non_hw_human/927c2e97-0b95-5031-81af-7cd0012ca811_014.jpg,"0,2 % = 20",477,153,"0,2% = 20"
+927c2e97-0b95-5031-81af-7cd0012ca811,16,school,formula,uk,non_hw_human/927c2e97-0b95-5031-81af-7cd0012ca811_016.jpg,"1% = 0,1",384,144,"1% = 0,1"
+927c2e97-0b95-5031-81af-7cd0012ca811,17,school,formula,uk,non_hw_human/927c2e97-0b95-5031-81af-7cd0012ca811_017.jpg,"1) 4,8 : 0,1 = 48 (км)",961,154,"1) 4,8 : 0,1 = 48 (км)"
+927c2e97-0b95-5031-81af-7cd0012ca811,18,school,formula,uk,non_hw_human/927c2e97-0b95-5031-81af-7cd0012ca811_018.jpg,2) 100 - 48 = 52 ( км),1089,139,2) 100 - 48 = 52 (км)
+927c2e97-0b95-5031-81af-7cd0012ca811,21,school,formula,uk,non_hw_human/927c2e97-0b95-5031-81af-7cd0012ca811_021.jpg,"60% = 0,6",474,175,"60% = 0,6"
+927c2e97-0b95-5031-81af-7cd0012ca811,22,school,formula,uk,non_hw_human/927c2e97-0b95-5031-81af-7cd0012ca811_022.jpg,"1) 180 : 0,6 = 300 (с.)",1017,146,"1) 180 : 0,6 = 300 (с.)"
+25e0752b-c6c5-5ec4-925f-9b81c2b00a19,1,school,formula,uk,non_hw_human/25e0752b-c6c5-5ec4-925f-9b81c2b00a19_001.jpg,1) 7 \frac{1}{15} - 2\frac{1}{3}= 7\frac{1}{15} - 2\frac{5}{15} = 6 \frac{16}{15} - 2\frac{5}{15} = 4 \frac{11}{15},2792,306,1) 7 \frac{1}{15} - 2 \frac{1}{3} = 7 \frac{1}{15} - 2 \frac{5}{15} = 6 \frac{16}{15} - 2 \frac{5}{15} = 4 \frac{11}{15}
+25e0752b-c6c5-5ec4-925f-9b81c2b00a19,2,school,formula,uk,non_hw_human/25e0752b-c6c5-5ec4-925f-9b81c2b00a19_002.jpg,2) 7 \frac{3}{10} - 2 \frac{11}{15}= 7 \frac{9}{30} - 2 \frac{22}{30} = 6 \frac{39}{30} - 2\frac{22}{30} = 4 \frac{17}{30},2872,312,2) 7 \frac{3^3}{10} - 2 \frac{11^2}{15} = 7 \frac{9}{30} - 2 \frac{22}{30} = 6 \frac{39}{30} - 2 \frac{22}{30} = 4 \frac{17}{30}
+49272118-880d-5d3a-b3de-a58bcb123c95,1,school,formula,uk,non_hw_human/49272118-880d-5d3a-b3de-a58bcb123c95_001.jpg,3) 187 / (- 1) = - 187,1703,197,3) 187 : (-1) = -187
+49272118-880d-5d3a-b3de-a58bcb123c95,2,school,formula,uk,non_hw_human/49272118-880d-5d3a-b3de-a58bcb123c95_002.jpg,1) - 13 / 1 = - 13,1448,214,1) -13 : 1 = -13
+49272118-880d-5d3a-b3de-a58bcb123c95,3,school,formula,uk,non_hw_human/49272118-880d-5d3a-b3de-a58bcb123c95_003.jpg,4) 0 / 6 = 0,741,243,4) 0 : 6 = 0
+49272118-880d-5d3a-b3de-a58bcb123c95,4,school,formula,uk,non_hw_human/49272118-880d-5d3a-b3de-a58bcb123c95_004.jpg,2) - 56 / (- 1) = 56,1463,200,2) -56 : (-1) = 56
+49272118-880d-5d3a-b3de-a58bcb123c95,5,school,formula,uk,non_hw_human/49272118-880d-5d3a-b3de-a58bcb123c95_005.jpg,"5) 8,92 / 1 / (- 2) / - 1) = 44,6",2470,226,"15) 8,92 : 1 : (-0,2) : -1) = 44,6"
+49272118-880d-5d3a-b3de-a58bcb123c95,6,school,formula,uk,non_hw_human/49272118-880d-5d3a-b3de-a58bcb123c95_006.jpg,"6) 1 / \frac{1}{2} / (- 1) * (- 2,5) = 1 / \frac{1}{2} / 1 / \frac{5}{2} = 1 * \frac{2}{1} * 1\frac{2}{5} = \frac{4}{5}",3664,409,"6) 1 : \frac{1}{2} : (-1) \cdot (-2,5) = 1 : \frac{1}{2} : 1 : \frac{5}{2} = 1 \cdot \frac{2}{1} \cdot 1 \frac{2}{5} = \frac{4}{5}"
+64c6512a-bbbd-5159-927f-afafad55adcb,3,school,formula,uk,non_hw_human/64c6512a-bbbd-5159-927f-afafad55adcb_003.jpg,"95% = 0,95",653,137,"95% = 0,95"
+64c6512a-bbbd-5159-927f-afafad55adcb,4,school,formula,uk,non_hw_human/64c6512a-bbbd-5159-927f-afafad55adcb_004.jpg,"42 * 0,95 = 39,9 (кг)",1191,149,"42 \cdot 0,95 = 39,9 (кг)"
+64c6512a-bbbd-5159-927f-afafad55adcb,5,school,table,uk,non_hw_human/64c6512a-bbbd-5159-927f-afafad55adcb_005.jpg,"42
+0,95
+210
+378
+3990",404,491,"42
+0,95
+210
+378
+39,90"
+df5499e4-1db2-5a67-8018-7d465c060404,1,school,formula,uk,non_hw_human/df5499e4-1db2-5a67-8018-7d465c060404_001.jpg,1) 27930 / 57 = 490,1089,218,1) 27930 : 57 = 490
+df5499e4-1db2-5a67-8018-7d465c060404,2,school,table,uk,non_hw_human/df5499e4-1db2-5a67-8018-7d465c060404_002.jpg,"27930 | 57
+228 | 490
+513
+513
+0",631,385,"24930 | 57
+228 | 490
+513
+513
+0"
+df5499e4-1db2-5a67-8018-7d465c060404,3,school,formula,uk,non_hw_human/df5499e4-1db2-5a67-8018-7d465c060404_003.jpg,"2) 495,6 / 0,7 = 4956 / 7 = 708",1672,196,"9) 495,6 : 0,7 = 4956 : 7 = 708"
+df5499e4-1db2-5a67-8018-7d465c060404,4,school,table,uk,non_hw_human/df5499e4-1db2-5a67-8018-7d465c060404_004.jpg,"4956 | 7
+49 | 708
+56
+56
+0",657,421,"4956 | 7
+49 | 708
+56
+56
+0"
+df5499e4-1db2-5a67-8018-7d465c060404,5,school,formula,uk,non_hw_human/df5499e4-1db2-5a67-8018-7d465c060404_005.jpg,"3) 17,02 / 3,7 = 170,2 / 37 = 4,6",1718,235,"3) 17,02 : 3,7 = 170,2 : 37 = 4,6"
+df5499e4-1db2-5a67-8018-7d465c060404,6,school,table,uk,non_hw_human/df5499e4-1db2-5a67-8018-7d465c060404_006.jpg,"170,2 | 37
+148 | 4,6
+222
+222
+0",605,456,"170,2 | 37
+148 | 4,6
+222
+222
+0"
+df5499e4-1db2-5a67-8018-7d465c060404,7,school,formula,uk,non_hw_human/df5499e4-1db2-5a67-8018-7d465c060404_007.jpg,"4) 18 / 1,25 = 1800 / 125 = 14,4",1907,279,"4) 18 : 1,25 = 1800 : 125 = 14,4"
+df5499e4-1db2-5a67-8018-7d465c060404,8,school,table,uk,non_hw_human/df5499e4-1db2-5a67-8018-7d465c060404_008.jpg,"1800 | 125
+125 | 14,4
+550
+500
+500
+500
+0",780,736,"1800 | 125
+125 | 14,4
+550
+550
+500
+500
+500
+500
+0"
+df5499e4-1db2-5a67-8018-7d465c060404,9,school,formula,uk,non_hw_human/df5499e4-1db2-5a67-8018-7d465c060404_009.jpg,"5) 167,4 / 0,62 = 16740 / 62 = 270",2176,324,"5) 167,4 : 0,62 = 16740 : 62 = 270"
+7bd8d7f3-6096-59e0-93b9-6ac71623e15e,0,school,formula,uk,non_hw_human/7bd8d7f3-6096-59e0-93b9-6ac71623e15e_000.jpg,31 |- 57| · |x| = 0,1644,320,3) |-5| - |7| \cdot |0| = 0
+7bd8d7f3-6096-59e0-93b9-6ac71623e15e,1,school,formula,uk,non_hw_human/7bd8d7f3-6096-59e0-93b9-6ac71623e15e_001.jpg,|x| = 0,672,264,|x| = 0
+7bd8d7f3-6096-59e0-93b9-6ac71623e15e,2,school,formula,uk,non_hw_human/7bd8d7f3-6096-59e0-93b9-6ac71623e15e_002.jpg,x = 0,489,240,x = 0
+0579f226-0fa3-5f1a-9a59-f786b5f7e219,4,school,formula,uk,non_hw_human/0579f226-0fa3-5f1a-9a59-f786b5f7e219_004.jpg,xy: (-7; 1; 0),699,148,xy: (-7; 1; 0)
+0579f226-0fa3-5f1a-9a59-f786b5f7e219,5,school,formula,uk,non_hw_human/0579f226-0fa3-5f1a-9a59-f786b5f7e219_005.jpg,С (-1; 2; 8),504,146,C(-1; 2; 8)
+0579f226-0fa3-5f1a-9a59-f786b5f7e219,6,school,formula,uk,non_hw_human/0579f226-0fa3-5f1a-9a59-f786b5f7e219_006.jpg,D (-4; 0; 2),574,151,B(-4; 0; 2)
+0579f226-0fa3-5f1a-9a59-f786b5f7e219,8,school,formula,uk,non_hw_human/0579f226-0fa3-5f1a-9a59-f786b5f7e219_008.jpg,CD = \sqrt{(-1 + 4)^2 + (2 - 0)^2 + (8 - 2)^2} = \sqrt{9 + 4 + 36} = \sqrt{49} = 7,2428,244,CO = \sqrt{(-1+4)^2+(2-0)^2+(8-2)^2} = \sqrt{9+4+36} = \sqrt{49} = 7
+0579f226-0fa3-5f1a-9a59-f786b5f7e219,14,school,formula,uk,non_hw_human/0579f226-0fa3-5f1a-9a59-f786b5f7e219_014.jpg,1139. V = a * b * c = 3 * 6 * 6 = 108 см^3 A.,1709,184,1139 V = a \cdot b \cdot c = 3 \cdot 6 \cdot 6 = 108 см^3
+0579f226-0fa3-5f1a-9a59-f786b5f7e219,15,school,formula,uk,non_hw_human/0579f226-0fa3-5f1a-9a59-f786b5f7e219_015.jpg,1140. V = 4 * 3 * 8 = 96 см^3. А.,1374,196,1140. V = 4 * 3 * 8 = 96 см^3
+0579f226-0fa3-5f1a-9a59-f786b5f7e219,20,school,formula,uk,non_hw_human/0579f226-0fa3-5f1a-9a59-f786b5f7e219_020.jpg,1142. a = \frac{72}{12} = 6 (см) A.,1371,192,1142. Q = \frac{72}{12} = 6 (см)
+b88edc39-3d64-54cf-b9ad-27969e898c76,0,school,formula,uk,non_hw_human/b88edc39-3d64-54cf-b9ad-27969e898c76_000.jpg,∠BOC = ∠BOA + ∠COA = 65° + 65° = 130°,2137,173,∠BDC = ∠BOA + ∠COA = 65° + 65° = 130°
+2c354d28-811d-532a-b3a1-a865e097d7bf,8,school,formula,uk,non_hw_human/2c354d28-811d-532a-b3a1-a865e097d7bf_008.jpg,"НСД (55, 132) = 11",672,108,"НСД (55, 132) = 11"
+2c354d28-811d-532a-b3a1-a865e097d7bf,10,school,formula,uk,non_hw_human/2c354d28-811d-532a-b3a1-a865e097d7bf_010.jpg,"НСК ( 56, 35) = 2 * 2 * 2 * 7 * 5 = 280",1427,113,"НСК (56, 35) = 2 \cdot 2 \cdot 2 \cdot 7 \cdot 5 = 280"
+2c354d28-811d-532a-b3a1-a865e097d7bf,12,school,table,uk,non_hw_human/2c354d28-811d-532a-b3a1-a865e097d7bf_012.jpg,"55 | 5
+11 | 11
+1 |",252,210,"55 | 5
+11 | 11
+1"
+2c354d28-811d-532a-b3a1-a865e097d7bf,13,school,table,uk,non_hw_human/2c354d28-811d-532a-b3a1-a865e097d7bf_013.jpg,"132 | 2
+66 | 2
+33 | 3
+11 | 11
+1 |",299,284,"132 | 2
+66 | 2
+33 | 3
+11 | 11
+1"
+2c354d28-811d-532a-b3a1-a865e097d7bf,14,school,table,uk,non_hw_human/2c354d28-811d-532a-b3a1-a865e097d7bf_014.jpg,"56 | 2
+28 | 2
+14 | 2
+7 | 7
+1 |",217,333,"56 | 2
+28 | 2
+14 | 2
+7 | 7
+1"
+2c354d28-811d-532a-b3a1-a865e097d7bf,15,school,table,uk,non_hw_human/2c354d28-811d-532a-b3a1-a865e097d7bf_015.jpg,"35 | 5
+7 | 7
+1 |",217,227,"35 | 5
+7 | 7
+1"
+9dee4fc3-628c-5df3-91a9-e46bd3ca6277,3,school,formula,uk,non_hw_human/9dee4fc3-628c-5df3-91a9-e46bd3ca6277_003.jpg,2) 8y = 10 + 3y,696,157,2) 8y = 10 + 39
+9dee4fc3-628c-5df3-91a9-e46bd3ca6277,4,school,formula,uk,non_hw_human/9dee4fc3-628c-5df3-91a9-e46bd3ca6277_004.jpg,1) 5x - 16 = 14,776,122,1) 5x - 16 = 14
+9dee4fc3-628c-5df3-91a9-e46bd3ca6277,5,school,formula,uk,non_hw_human/9dee4fc3-628c-5df3-91a9-e46bd3ca6277_005.jpg,8y - 3y = 10,623,153,"8,4 - 3y = 10"
+9dee4fc3-628c-5df3-91a9-e46bd3ca6277,6,school,formula,uk,non_hw_human/9dee4fc3-628c-5df3-91a9-e46bd3ca6277_006.jpg,5x = 16 + 14,529,124,5x = 16 + 14
+9dee4fc3-628c-5df3-91a9-e46bd3ca6277,7,school,formula,uk,non_hw_human/9dee4fc3-628c-5df3-91a9-e46bd3ca6277_007.jpg,5y = 10,446,128,5u = 10
+9dee4fc3-628c-5df3-91a9-e46bd3ca6277,8,school,formula,uk,non_hw_human/9dee4fc3-628c-5df3-91a9-e46bd3ca6277_008.jpg,5X = 30,344,106,5x = 30
+9dee4fc3-628c-5df3-91a9-e46bd3ca6277,9,school,formula,uk,non_hw_human/9dee4fc3-628c-5df3-91a9-e46bd3ca6277_009.jpg,y = 10 / 5,499,176,y = 10 : 5
+9dee4fc3-628c-5df3-91a9-e46bd3ca6277,10,school,formula,uk,non_hw_human/9dee4fc3-628c-5df3-91a9-e46bd3ca6277_010.jpg,x = 5 / 30,400,129,x = 5 : 30
+9dee4fc3-628c-5df3-91a9-e46bd3ca6277,11,school,formula,uk,non_hw_human/9dee4fc3-628c-5df3-91a9-e46bd3ca6277_011.jpg,y = 2,246,100,y = 2
+9dee4fc3-628c-5df3-91a9-e46bd3ca6277,12,school,formula,uk,non_hw_human/9dee4fc3-628c-5df3-91a9-e46bd3ca6277_012.jpg,x = 6,181,92,x = 6
+9dee4fc3-628c-5df3-91a9-e46bd3ca6277,14,school,formula,uk,non_hw_human/9dee4fc3-628c-5df3-91a9-e46bd3ca6277_014.jpg,3) 24x - 16 = 8 + 12x,883,114,3) 24x - 16 = 8 + 12x
+9dee4fc3-628c-5df3-91a9-e46bd3ca6277,15,school,formula,uk,non_hw_human/9dee4fc3-628c-5df3-91a9-e46bd3ca6277_015.jpg,-y - 2y = 6 - 12,757,133,-y - 2y = 6 - 12
+9dee4fc3-628c-5df3-91a9-e46bd3ca6277,16,school,formula,uk,non_hw_human/9dee4fc3-628c-5df3-91a9-e46bd3ca6277_016.jpg,24x - 12x = 8 + 16,706,116,24x - 12x = 8 + 16
+9dee4fc3-628c-5df3-91a9-e46bd3ca6277,17,school,formula,uk,non_hw_human/9dee4fc3-628c-5df3-91a9-e46bd3ca6277_017.jpg,-3y = -6,428,171,-3y = -6
+9dee4fc3-628c-5df3-91a9-e46bd3ca6277,18,school,formula,uk,non_hw_human/9dee4fc3-628c-5df3-91a9-e46bd3ca6277_018.jpg,12x = 24,438,90,12x = 24
+9dee4fc3-628c-5df3-91a9-e46bd3ca6277,19,school,formula,uk,non_hw_human/9dee4fc3-628c-5df3-91a9-e46bd3ca6277_019.jpg,y = -6 / (-3),537,112,y = -6 : (-3)
+9dee4fc3-628c-5df3-91a9-e46bd3ca6277,20,school,formula,uk,non_hw_human/9dee4fc3-628c-5df3-91a9-e46bd3ca6277_020.jpg,x = 24 / 12,443,108,x = 24 : 12
+9dee4fc3-628c-5df3-91a9-e46bd3ca6277,21,school,formula,uk,non_hw_human/9dee4fc3-628c-5df3-91a9-e46bd3ca6277_021.jpg,y = 2,267,140,y = 2
+9dee4fc3-628c-5df3-91a9-e46bd3ca6277,22,school,formula,uk,non_hw_human/9dee4fc3-628c-5df3-91a9-e46bd3ca6277_022.jpg,x = 2,238,98,x = 2
+9dee4fc3-628c-5df3-91a9-e46bd3ca6277,23,school,formula,uk,non_hw_human/9dee4fc3-628c-5df3-91a9-e46bd3ca6277_023.jpg,6) -3y - 8 = 2y + 7,929,148,6) -3y - 8 = 2y + 7
+9dee4fc3-628c-5df3-91a9-e46bd3ca6277,24,school,formula,uk,non_hw_human/9dee4fc3-628c-5df3-91a9-e46bd3ca6277_024.jpg,5) 3x + 3 = 27 - 5x,869,109,5) 3x + 3 = 27 - 5x
+9dee4fc3-628c-5df3-91a9-e46bd3ca6277,25,school,formula,uk,non_hw_human/9dee4fc3-628c-5df3-91a9-e46bd3ca6277_025.jpg,-3y + 2y = 7 + 8,773,136,-3y + 2y = 7 + 8
+9dee4fc3-628c-5df3-91a9-e46bd3ca6277,26,school,formula,uk,non_hw_human/9dee4fc3-628c-5df3-91a9-e46bd3ca6277_026.jpg,3X + 5X = 27 - 3,687,98,3x + 5x = 27 - 3
+9dee4fc3-628c-5df3-91a9-e46bd3ca6277,27,school,formula,uk,non_hw_human/9dee4fc3-628c-5df3-91a9-e46bd3ca6277_027.jpg,-5y = 15,451,115,-54 = 15
+9dee4fc3-628c-5df3-91a9-e46bd3ca6277,28,school,formula,uk,non_hw_human/9dee4fc3-628c-5df3-91a9-e46bd3ca6277_028.jpg,8x = 24,405,110,8x = 24
+9dee4fc3-628c-5df3-91a9-e46bd3ca6277,29,school,formula,uk,non_hw_human/9dee4fc3-628c-5df3-91a9-e46bd3ca6277_029.jpg,y = 15 / (5),547,144,y = 15 : 5
+9dee4fc3-628c-5df3-91a9-e46bd3ca6277,30,school,formula,uk,non_hw_human/9dee4fc3-628c-5df3-91a9-e46bd3ca6277_030.jpg,x = 24 / 8,382,95,x = 24 : 8
+9dee4fc3-628c-5df3-91a9-e46bd3ca6277,31,school,formula,uk,non_hw_human/9dee4fc3-628c-5df3-91a9-e46bd3ca6277_031.jpg,X = 3,121,75,x = 3
+9dee4fc3-628c-5df3-91a9-e46bd3ca6277,32,school,formula,uk,non_hw_human/9dee4fc3-628c-5df3-91a9-e46bd3ca6277_032.jpg,y = 3,212,113,y = 3
+8c7143ea-afa8-5860-8b15-03e9dcebc20c,4,school,formula,uk,non_hw_human/8c7143ea-afa8-5860-8b15-03e9dcebc20c_004.jpg,BD = \sqrt{AB^2 + AD^2} = \sqrt{8^2 + 15^2} = \sqrt{64 + 225} =,2103,189,BD = \sqrt{AB^2 + AD^2} = \sqrt{8^2 + 15^2} = \sqrt{64 + 225}
+8c7143ea-afa8-5860-8b15-03e9dcebc20c,5,school,formula,uk,non_hw_human/8c7143ea-afa8-5860-8b15-03e9dcebc20c_005.jpg,= \sqrt{289} = 17см,1126,167,= \sqrt{289} = 17 см
+8c7143ea-afa8-5860-8b15-03e9dcebc20c,7,school,formula,uk,non_hw_human/8c7143ea-afa8-5860-8b15-03e9dcebc20c_007.jpg,SO = OD = \frac{1}{2}BD бо ∠ SDO = 45°,2075,146,"SO = OD = \frac{1}{2} BD, \angle SDO = 45^\circ"
+8c7143ea-afa8-5860-8b15-03e9dcebc20c,8,school,formula,uk,non_hw_human/8c7143ea-afa8-5860-8b15-03e9dcebc20c_008.jpg,"SO = \frac{1}{2} * 17 = 8,5см",1224,149,"S_0 = \frac{1}{2} \cdot 17 = 8,5 см"
+8c7143ea-afa8-5860-8b15-03e9dcebc20c,9,school,formula,uk,non_hw_human/8c7143ea-afa8-5860-8b15-03e9dcebc20c_009.jpg,VSABCD = \frac{1}{3} * Sосн * h,1286,206,V_{SABCD} = \frac{1}{3} \cdot S_{осн} \cdot h
+8c7143ea-afa8-5860-8b15-03e9dcebc20c,10,school,formula,uk,non_hw_human/8c7143ea-afa8-5860-8b15-03e9dcebc20c_010.jpg,Sосн = 8 * 15 = 120см^2,1553,179,S_{осн} = 8 \cdot 15 = 120 см^2
+8c7143ea-afa8-5860-8b15-03e9dcebc20c,11,school,formula,uk,non_hw_human/8c7143ea-afa8-5860-8b15-03e9dcebc20c_011.jpg,"VSABCD = \frac{1}{3} * 120 * 8,5 = 40 * 8,5 =",2057,237,"V_{ABCD} = \frac{1}{3} \cdot 120 \cdot 8,5 = 40 \cdot 8,5 ="
+8c7143ea-afa8-5860-8b15-03e9dcebc20c,12,school,formula,uk,non_hw_human/8c7143ea-afa8-5860-8b15-03e9dcebc20c_012.jpg,= 340см^3,867,167,= 340 см^3
