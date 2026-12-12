@@ -1,0 +1,348 @@
+{
+  "identity": {
+    "model_key": "qwen35-4b",
+    "model_id": "Qwen/Qwen3.5-4B",
+    "model_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+    "task": "htr",
+    "silver_scope": "pool",
+    "seed": 42,
+    "human_revision": "78697007cfa5f77aae5d3b9fcedfac3169f84fb6",
+    "silver_revision": "50b4cdc0e861ae2adf481def238068563f405ff8",
+    "validation_split_sha256": "51c79caa343c7c20f00345f8b9dd65a772fae615958ed0633353e900e3dfb476",
+    "silver_pool_sha256": "8a1814fba71c1eb440f94a8a762bbf5e530556f7fc89ff31e84770322944cc57",
+    "extra_silver_sha256": "796d4e7ebfeb092b2ea7cd9d30c7502309097c04cc7d27d04fb167eeb0af8032",
+    "silver_dropped_overlong": {},
+    "crop_summary_sha256": "1d06ec60a59653143d59fb7fc04d5cd84ce2db0ead59723e2c00dd4c07aba2b6",
+    "lora_r": 64,
+    "lora_alpha": 128,
+    "effective_batch": 32,
+    "bf16": true,
+    "torch_version": "2.14.1+cu130",
+    "stage": "mixed",
+    "epochs": 3,
+    "lr": 0.00015,
+    "weight_decay": 0.01,
+    "warmup_fraction": 0.08,
+    "parent_adapter": null,
+    "parent_adapter_sha256": null
+  },
+  "status": "completed",
+  "best_epoch": 3,
+  "history": [
+    {
+      "epoch": 1,
+      "exposures": 34134,
+      "counts_by_type": {
+        "handwritten": 34134
+      },
+      "train_loss": 0.4755796321862811,
+      "selection_cer": 0.12310923090969961,
+      "metrics": {
+        "selection_cer": 0.12310923090969961,
+        "splits": {
+          "htr": {
+            "overall": {
+              "count": 2076,
+              "pages": 131,
+              "chars": 65714,
+              "char_errors": 8090,
+              "cer": 0.12310923090969961,
+              "wer": 0.2678919521024784,
+              "exact_match": 0.4542389210019268,
+              "cer_ci95": [
+                0.06770383105091471,
+                0.22509645974386158
+              ]
+            },
+            "macro_cer_all": 0.12310923090969961,
+            "macro_cer_reliable": 0.12310923090969961,
+            "reliable_types": [
+              "handwritten"
+            ],
+            "selection_cer": 0.12310923090969961,
+            "by_type": {
+              "handwritten": {
+                "count": 2076,
+                "pages": 131,
+                "chars": 65714,
+                "char_errors": 8090,
+                "cer": 0.12310923090969961,
+                "wer": 0.2678919521024784,
+                "exact_match": 0.4542389210019268,
+                "cer_ci95": [
+                  0.06770383105091471,
+                  0.22509645974386158
+                ]
+              }
+            },
+            "by_source": {
+              "archive": {
+                "count": 305,
+                "pages": 13,
+                "chars": 11347,
+                "char_errors": 1141,
+                "cer": 0.10055521283158544,
+                "wer": 0.2907651715039578,
+                "exact_match": 0.1737704918032787,
+                "cer_ci95": [
+                  0.08052014360326101,
+                  0.12393896349862259
+                ]
+              },
+              "dictation": {
+                "count": 802,
+                "pages": 36,
+                "chars": 28561,
+                "char_errors": 3896,
+                "cer": 0.13640978957319422,
+                "wer": 0.21270182992465017,
+                "exact_match": 0.6309226932668329,
+                "cer_ci95": [
+                  0.02553405335187478,
+                  0.35368549985052417
+                ]
+              },
+              "school": {
+                "count": 691,
+                "pages": 67,
+                "chars": 14314,
+                "char_errors": 1865,
+                "cer": 0.13029202179684224,
+                "wer": 0.36106687898089174,
+                "exact_match": 0.4211287988422576,
+                "cer_ci95": [
+                  0.08700066739708959,
+                  0.18583106772287267
+                ]
+              },
+              "university": {
+                "count": 278,
+                "pages": 15,
+                "chars": 11492,
+                "char_errors": 1188,
+                "cer": 0.10337626174730247,
+                "wer": 0.2556653108657757,
+                "exact_match": 0.3345323741007194,
+                "cer_ci95": [
+                  0.0769651162970066,
+                  0.13492985901964147
+                ]
+              }
+            }
+          }
+        }
+      },
+      "minutes": 85.3719836435339
+    },
+    {
+      "epoch": 2,
+      "exposures": 34134,
+      "counts_by_type": {
+        "handwritten": 34134
+      },
+      "train_loss": 0.22780714317917958,
+      "selection_cer": 0.08095687372553793,
+      "metrics": {
+        "selection_cer": 0.08095687372553793,
+        "splits": {
+          "htr": {
+            "overall": {
+              "count": 2076,
+              "pages": 131,
+              "chars": 65714,
+              "char_errors": 5320,
+              "cer": 0.08095687372553793,
+              "wer": 0.20662768031189083,
+              "exact_match": 0.5077071290944123,
+              "cer_ci95": [
+                0.052202963397818714,
+                0.12841987667689644
+              ]
+            },
+            "macro_cer_all": 0.08095687372553793,
+            "macro_cer_reliable": 0.08095687372553793,
+            "reliable_types": [
+              "handwritten"
+            ],
+            "selection_cer": 0.08095687372553793,
+            "by_type": {
+              "handwritten": {
+                "count": 2076,
+                "pages": 131,
+                "chars": 65714,
+                "char_errors": 5320,
+                "cer": 0.08095687372553793,
+                "wer": 0.20662768031189083,
+                "exact_match": 0.5077071290944123,
+                "cer_ci95": [
+                  0.052202963397818714,
+                  0.12841987667689644
+                ]
+              }
+            },
+            "by_source": {
+              "archive": {
+                "count": 305,
+                "pages": 13,
+                "chars": 11347,
+                "char_errors": 957,
+                "cer": 0.0843394729884551,
+                "wer": 0.2532981530343008,
+                "exact_match": 0.2459016393442623,
+                "cer_ci95": [
+                  0.06850431373219412,
+                  0.10322019079941976
+                ]
+              },
+              "dictation": {
+                "count": 802,
+                "pages": 36,
+                "chars": 28561,
+                "char_errors": 2136,
+                "cer": 0.07478729736353769,
+                "wer": 0.14682454251883745,
+                "exact_match": 0.6571072319201995,
+                "cer_ci95": [
+                  0.020332897447307624,
+                  0.1787916947080868
+                ]
+              },
+              "school": {
+                "count": 691,
+                "pages": 67,
+                "chars": 14314,
+                "char_errors": 1383,
+                "cer": 0.09661869498393182,
+                "wer": 0.28264331210191085,
+                "exact_match": 0.5050651230101303,
+                "cer_ci95": [
+                  0.06820159832854018,
+                  0.12986195222124686
+                ]
+              },
+              "university": {
+                "count": 278,
+                "pages": 15,
+                "chars": 11492,
+                "char_errors": 844,
+                "cer": 0.07344239470936303,
+                "wer": 0.20569436374201047,
+                "exact_match": 0.37050359712230213,
+                "cer_ci95": [
+                  0.055272590082319016,
+                  0.096793871143782
+                ]
+              }
+            }
+          }
+        }
+      },
+      "minutes": 83.78991247743446
+    },
+    {
+      "epoch": 3,
+      "exposures": 34134,
+      "counts_by_type": {
+        "handwritten": 34134
+      },
+      "train_loss": 0.07674166612085322,
+      "selection_cer": 0.07544815412240923,
+      "metrics": {
+        "selection_cer": 0.07544815412240923,
+        "splits": {
+          "htr": {
+            "overall": {
+              "count": 2076,
+              "pages": 131,
+              "chars": 65714,
+              "char_errors": 4958,
+              "cer": 0.07544815412240923,
+              "wer": 0.1924255082149819,
+              "exact_match": 0.5390173410404624,
+              "cer_ci95": [
+                0.04515144009244649,
+                0.13067574917613417
+              ]
+            },
+            "macro_cer_all": 0.07544815412240923,
+            "macro_cer_reliable": 0.07544815412240923,
+            "reliable_types": [
+              "handwritten"
+            ],
+            "selection_cer": 0.07544815412240923,
+            "by_type": {
+              "handwritten": {
+                "count": 2076,
+                "pages": 131,
+                "chars": 65714,
+                "char_errors": 4958,
+                "cer": 0.07544815412240923,
+                "wer": 0.1924255082149819,
+                "exact_match": 0.5390173410404624,
+                "cer_ci95": [
+                  0.04515144009244649,
+                  0.13067574917613417
+                ]
+              }
+            },
+            "by_source": {
+              "archive": {
+                "count": 305,
+                "pages": 13,
+                "chars": 11347,
+                "char_errors": 834,
+                "cer": 0.073499603419406,
+                "wer": 0.22269129287598943,
+                "exact_match": 0.28524590163934427,
+                "cer_ci95": [
+                  0.05905362358707148,
+                  0.09178114993257103
+                ]
+              },
+              "dictation": {
+                "count": 802,
+                "pages": 36,
+                "chars": 28561,
+                "char_errors": 2163,
+                "cer": 0.07573264241448129,
+                "wer": 0.14294940796555436,
+                "exact_match": 0.6895261845386533,
+                "cer_ci95": [
+                  0.016397756688153377,
+                  0.19191511066672615
+                ]
+              },
+              "school": {
+                "count": 691,
+                "pages": 67,
+                "chars": 14314,
+                "char_errors": 1187,
+                "cer": 0.08292580690233338,
+                "wer": 0.26831210191082805,
+                "exact_match": 0.5137481910274964,
+                "cer_ci95": [
+                  0.05986611240404983,
+                  0.1091716814161428
+                ]
+              },
+              "university": {
+                "count": 278,
+                "pages": 15,
+                "chars": 11492,
+                "char_errors": 774,
+                "cer": 0.06735120083536374,
+                "wer": 0.1818710052295177,
+                "exact_match": 0.4460431654676259,
+                "cer_ci95": [
+                  0.0470794080311928,
+                  0.08949177116851588
+                ]
+              }
+            }
+          }
+        }
+      },
+      "minutes": 83.6552323979345
+    }
+  ]
+}

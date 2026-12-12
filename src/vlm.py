@@ -160,6 +160,19 @@ def normalize_prediction(text, region_type):
     return ' '.join(text.split())
 
 
+def drop_overlong_targets(frame, tokenizer):
+    """Drop rows whose target (+ end token) exceeds its type's generation cap.
+
+    The model can never emit such targets at inference, and the few that exist are long silver tables
+    that dominate peak VRAM. Returns `(kept_frame, dropped_counts_by_type)`.
+    """
+    lengths = [len(tokenizer.encode(str(t), add_special_tokens=False)) + 1 for t in frame['target']]
+    caps = frame['region_type'].map(MAX_NEW_TOKENS_BY_TYPE).fillna(160).astype(int)
+    over = pd.Series(lengths, index=frame.index) > caps
+    dropped = frame.loc[over, 'region_type'].value_counts().sort_index().to_dict()
+    return frame.loc[~over].reset_index(drop=True), {k: int(v) for k, v in dropped.items()}
+
+
 def resize_crop(image, region_type, *, max_pixels=None, min_side=32):
     """Resize a PIL RGB crop while preserving aspect ratio, ensuring min_side >= 32 and bounded pixels."""
     im = image.convert('RGB')
@@ -215,6 +228,44 @@ def find_subsequence_end(seq, pattern):
     return -1
 
 
+def response_only_loss(model, batch):
+    """Causal-LM loss computed from logits of the supervised (response) span only.
+
+    The default forward computes logits for every position (image + prompt tokens included) over a
+    248k vocabulary and upcasts them to fp32, which costs ~5.6 GiB for a batch of 4 large tables.
+    Here `logits_to_keep` limits the LM head to the tail that contains all supervised tokens. The loss
+    is the mean over supervised tokens, identical to the transformers default.
+    """
+    labels = batch['labels']
+    inputs = {k: v for k, v in batch.items() if k != 'labels'}
+    supervised = labels != -100
+    if not supervised.any():
+        raise RuntimeError('Batch has no supervised tokens')
+    seq_len = labels.shape[1]
+    first = int(supervised.float().argmax(dim=1)[supervised.any(dim=1)].min())
+    keep = seq_len - first + 1  # logits at position first-1 predict the first supervised token
+    logits = model(**inputs, logits_to_keep=keep).logits  # (B, keep, V) for positions seq_len-keep..seq_len-1
+    shift_logits = logits[:, :-1, :].float()
+    shift_labels = labels[:, seq_len - keep + 1:]
+    return torch.nn.functional.cross_entropy(
+        shift_logits.reshape(-1, shift_logits.shape[-1]), shift_labels.reshape(-1), ignore_index=-100
+    )
+
+
+def stop_token_ids(processor):
+    """End-of-turn ids for generation. Qwen3.5 ships no generation_config.json, so `generate` would
+    otherwise not stop at `<|im_end|>` and run on into a hallucinated next turn until max_new_tokens."""
+    tok = processor.tokenizer
+    ids = []
+    for token in ('<|im_end|>', '<|endoftext|>', tok.eos_token):
+        tid = tok.convert_tokens_to_ids(token) if token else None
+        if isinstance(tid, int) and tid != tok.unk_token_id and tid not in ids:
+            ids.append(tid)
+    if not ids:
+        raise ValueError('No end-of-turn token found in tokenizer')
+    return ids
+
+
 class CropAugment:
     """Mild photometric jitter + rare light blur that preserves text geometry and reading direction."""
 
@@ -257,7 +308,9 @@ class VLMCollator:
         self.prefix_ids = assistant_prefix_ids(processor, model_key)
 
     def __call__(self, batch):
-        self.processor.tokenizer.padding_side = 'right'
+        # Left padding (as in generation): every response ends at the last position, so the loss only
+        # needs logits for the final max-response-length positions (see response_only_loss).
+        self.processor.tokenizer.padding_side = 'left'
         messages = [build_messages(img, rtype, target) for img, rtype, target in batch]
         encoded = self.processor.apply_chat_template(
             messages,
@@ -386,6 +439,7 @@ def predict_crops(
                 do_sample=False,
                 use_cache=True,
                 pad_token_id=processor.tokenizer.pad_token_id,
+                eos_token_id=stop_token_ids(processor),
             )
         new_tokens = generated[:, prompt_len:]
         decoded = processor.batch_decode(new_tokens, skip_special_tokens=True)
@@ -433,6 +487,7 @@ def predict_pil_crops(model, processor, model_key, images, region_types, *, batc
                 do_sample=False,
                 use_cache=True,
                 pad_token_id=processor.tokenizer.pad_token_id,
+                eos_token_id=stop_token_ids(processor),
             )
         decoded = processor.batch_decode(generated[:, prompt_len:], skip_special_tokens=True)
         out.extend(normalize_prediction(t, rt) for t, rt in zip(decoded, b_types))

@@ -35,13 +35,17 @@ from htr import REVISION, SILVER_TEST_REVISION, SPLIT_FILE, cer_interval, split_
 from pipeline import NMS_IOU, THRESHOLD, detect, page_errors, reference_lines, transcribe_page_vlm  # noqa: E402
 from vlm import (  # noqa: E402
     EXTRA_SILVER_MANIFEST,
+    MAX_PIXELS_BY_TYPE,
     NON_HW_TYPES,
     VLM_CROP_DIR,
     VLM_MODELS,
     VLMCollator,
     VLMCropDataset,
+    drop_overlong_targets,
+    load_processor,
     load_vlm,
     predict_crops,
+    response_only_loss,
     score_predictions,
 )
 
@@ -194,6 +198,26 @@ def build_epoch_frame(task, stage, human_df, silver_df, epoch):
     return combined.iloc[order].reset_index(drop=True)
 
 
+def bucket_batches(frame, batch_size, seed):
+    """Order rows so each micro-batch holds crops of the same type and similar size, then shuffle batches.
+
+    Mixing a 100-token annotation with a 2,000-token table in one batch wastes most of the compute on
+    padding. Sorting by (type, capped pixels, target length) with a random tiebreak and shuffling the
+    order of whole micro-batches keeps padding small while the batch sequence stays random.
+    """
+    rng = np.random.default_rng(seed)
+    caps = frame['region_type'].map(MAX_PIXELS_BY_TYPE).fillna(327_680).to_numpy()
+    pixels = np.minimum(frame['width'].astype(int).to_numpy() * frame['height'].astype(int).to_numpy(), caps)
+    chars = frame['target'].astype(str).str.len().to_numpy()
+    order = np.lexsort((rng.random(len(frame)), chars, pixels, frame['region_type'].to_numpy()))
+    starts = np.arange(0, len(frame), batch_size)
+    batches = [order[i:i + batch_size] for i in starts]
+    full = [i for i, b in enumerate(batches) if len(b) == batch_size]
+    rest = [i for i, b in enumerate(batches) if len(b) < batch_size]  # short batch stays last, keeping alignment
+    shuffled = np.concatenate([batches[i] for i in list(rng.permutation(full)) + rest])
+    return frame.iloc[shuffled].reset_index(drop=True)
+
+
 def evaluate_frame(model, processor, model_key, val_df, crop_dir, batch_size, bf16):
     """Grouped greedy evaluation (by region_type & area for fast batching), preserving row order."""
     work = val_df.copy()
@@ -285,7 +309,7 @@ def train_epoch(model, loader, optimizer, scheduler, effective_batch, epoch, bf1
         window = min(accum, remaining_batches)
         batch = {k: v.to(device, non_blocking=True) if hasattr(v, 'to') else v for k, v in batch.items()}
         with amp:
-            loss = model(**batch).loss
+            loss = response_only_loss(model, batch)
         if not torch.isfinite(loss):
             raise RuntimeError(f'Non-finite loss at epoch {epoch}, step {step + 1}')
         (loss / window).backward()
@@ -338,6 +362,14 @@ def train_stage(stage, parent_adapter, frames, args, identity, device, bf16):
     stage_cfg = TASK_DEFAULTS[args.task]['stages'][stage]
     epochs = args.epochs_override if args.epochs_override else stage_cfg['epochs']
     lr = args.lr_override if args.lr_override else stage_cfg['lr']
+
+    # A finished stage needs no model load or identity re-check (a later stage may run on a newer torch).
+    done_path = stage_dir / 'training.json'
+    if done_path.is_file() and (stage_dir / 'best').is_dir():
+        done = json.loads(done_path.read_text())
+        if done.get('status') == 'completed' and len(done.get('history', [])) == epochs:
+            print(f'{stage}: already completed (best epoch {done["best_epoch"]}), skipping', flush=True)
+            return True
 
     stage_identity = identity | dict(
         stage=stage,
@@ -403,6 +435,7 @@ def train_stage(stage, parent_adapter, frames, args, identity, device, bf16):
             return False
 
         ep_frame = build_epoch_frame(args.task, stage, human_df, silver_df, ep)
+        ep_frame = bucket_batches(ep_frame, args.batch_size, SEED + 1000 * ep + (0 if stage == 'mixed' else 500))
         counts_by_type = ep_frame.groupby('region_type').size().to_dict()
         print(f'{stage}: epoch {ep}/{epochs} ({len(ep_frame):,} exposures: {counts_by_type})', flush=True)
         dataset = VLMCropDataset(ep_frame, args.crop_dir, augment=True)
@@ -481,7 +514,21 @@ def run_smoke(args, frames, device, bf16):
     )
     model.print_trainable_parameters()
 
-    sample_train = pd.concat([human_df.head(args.batch_size), silver_df.head(args.batch_size)], ignore_index=True)
+    # First batch is the worst case for VRAM: the largest crops after the per-type pixel cap, longest
+    # targets first, so an OOM shows up here rather than hours into an epoch. Second batch is typical.
+    pool = pd.concat([human_df, silver_df], ignore_index=True)
+    caps = pool['region_type'].map(MAX_PIXELS_BY_TYPE).fillna(327_680)
+    pool['_pixels'] = np.minimum(pool['width'].astype(int) * pool['height'].astype(int), caps)
+    pool['_chars'] = pool['target'].astype(str).str.len()
+    worst = pool.sort_values(['_pixels', '_chars'], ascending=False).head(args.batch_size)
+    print(
+        'Smoke worst-case batch:',
+        list(zip(worst['region_type'], worst['_pixels'].astype(int), worst['_chars'])),
+        flush=True,
+    )
+    sample_train = pd.concat(
+        [worst.drop(columns=['_pixels', '_chars']), human_df.head(args.batch_size)], ignore_index=True
+    )
     collator = VLMCollator(processor, args.model)
     loader = torch.utils.data.DataLoader(
         VLMCropDataset(sample_train, args.crop_dir, augment=True),
@@ -490,6 +537,22 @@ def run_smoke(args, frames, device, bf16):
         num_workers=0,
         collate_fn=collator,
     )
+    # The response-only loss must equal the default full-logits loss (checked on a typical batch).
+    check = collator([loader.dataset[i] for i in range(len(sample_train) - args.batch_size, len(sample_train))])
+    check = {k: v.to(device) if hasattr(v, 'to') else v for k, v in check.items()}
+    amp = torch.autocast('cuda', dtype=torch.bfloat16) if (bf16 and device.type == 'cuda') else nullcontext()
+    model.eval()  # no LoRA dropout, so both losses see the same forward pass
+    with torch.no_grad(), amp:
+        full = model(**check).loss.float().item()
+        tail = response_only_loss(model, check).float().item()
+    print(f'Smoke loss check: full {full:.5f} vs response-only {tail:.5f}', flush=True)
+    if not math.isclose(full, tail, rel_tol=2e-3, abs_tol=2e-3):
+        raise RuntimeError(f'response_only_loss mismatch: {full} vs {tail}')
+    del check
+    if torch.cuda.is_available():
+        torch.cuda.empty_cache()
+        torch.cuda.reset_peak_memory_stats()
+
     trainable = [p for p in model.parameters() if p.requires_grad]
     before = trainable[0].detach().cpu().clone()
     optimizer = torch.optim.AdamW(trainable, lr=1e-4)
@@ -687,6 +750,12 @@ def main():
 
     frames = load_task_frames(args.task, args.crop_dir, args.silver_scope)
     human_df, silver_df, val_frames = frames
+    silver_dropped = {}
+    if args.action in ('smoke', 'train'):
+        # Silver only: human training data and validation are never filtered.
+        silver_df, silver_dropped = drop_overlong_targets(silver_df, load_processor(args.model).tokenizer)
+        print(f'Dropped silver targets longer than the generation cap: {silver_dropped or "none"}', flush=True)
+        frames = (human_df, silver_df, val_frames)
     args.output.mkdir(parents=True, exist_ok=True)
 
     with (args.output / 'run.lock').open('a') as lock:
@@ -728,10 +797,12 @@ def main():
             validation_split_sha256=sha(SPLIT_FILE),
             silver_pool_sha256=sha(POOL_MANIFEST),
             extra_silver_sha256=sha(EXTRA_SILVER_MANIFEST),
+            silver_dropped_overlong=silver_dropped,
             crop_summary_sha256=sha(args.crop_dir / 'summary.json'),
             lora_r=args.lora_r,
             lora_alpha=args.lora_alpha,
-            batch_size=args.batch_size,
+            # batch_size is deliberately not part of the identity: an OOM retry at a smaller micro-batch
+            # keeps the same effective batch via gradient accumulation and must resume cleanly.
             effective_batch=args.effective_batch,
             bf16=bf16,
             torch_version=torch.__version__,
