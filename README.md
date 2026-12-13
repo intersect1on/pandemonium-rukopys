@@ -8,7 +8,7 @@ RF-DETR Small finds seven region types. Handwritten boxes are cropped from the o
 
 RF-DETR Small EMA (1536 px, seed 42, score ≥ 0.35, class-wise NMS 0.50) + Qwen3.5-4B with the human-polish adapter reached **15.78% handwritten page CER** on 382 pages (95% page-bootstrap interval 13.91–17.76%). On 6,612 annotated lines, CER was **9.11%** and WER **21.11%**. Page CER includes missing, extra and misordered text. The 640 + TrOCR A baseline scored 24.08%. On the same 1536 boxes, TrOCR M scored 17.84%. [Final comparison by source and public benchmarks](results/final/README.md)
 
-With Qwen3.5-9B reading the other text types, the full system scored **0.87008** in a late submission to [Handwritten to Data](https://www.kaggle.com/competitions/handwritten-to-data) on Kaggle. With TrOCR M for handwriting it scored 0.85682. The winning score was 0.92320. [Score breakdown](results/final/README.md#public-benchmarks)
+With Qwen3.5-9B reading the other text types, the full system scored **0.87008** in an unranked late submission to [Handwritten to Data](https://www.kaggle.com/competitions/handwritten-to-data) on Kaggle. With TrOCR M for handwriting it scored 0.85682. The winning score was 0.92320. [Score breakdown](results/final/README.md#public-benchmarks)
 
 | RF-DETR Small | Raw mAP | Handwriting AP | Type macro-F1 | Line coverage | Missed | Extra |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -39,7 +39,13 @@ uv run --locked python scripts/page_comparison.py
 
 ### Single-page demo
 
-The detector needs the full checkpoint folder at `models/rf-hires/rf-small-1536-seed42/best/`. The optional readers use `models/trocr-uk-silver-human-M/` or the LoRA adapter at `models/vlm-htr-qwen35-4b/human_polish/best/` with the base model pinned in [src/vlm.py](src/vlm.py). Weights are external to Git.
+Download the [RF-DETR Small 1536](https://huggingface.co/St4lex/rukopys-rf-detr-small-1536) detector and either [TrOCR M](https://huggingface.co/St4lex/rukopys-trocr-ukrainian-handwriting) or the [Qwen3.5-4B LoRA](https://huggingface.co/St4lex/rukopys-qwen3.5-4b-handwriting-lora) adapter. The Qwen reader also downloads the [pinned base model](src/vlm.py) on first use.
+
+```sh
+uv run --locked hf download St4lex/rukopys-rf-detr-small-1536 --revision ad7003c89b90c5acaab50b6aae07ffb9dc6530c4 --local-dir models/rf-hires/rf-small-1536-seed42/best
+uv run --locked hf download St4lex/rukopys-trocr-ukrainian-handwriting --revision 5596a11514aa89f01c29ebd7f33ce8d411aa9ac0 --local-dir models/trocr-uk-silver-human-M
+uv run --locked hf download St4lex/rukopys-qwen3.5-4b-handwriting-lora --revision d04b785a4b9c78326b41f31664ca523090aaceb3 --local-dir models/vlm-htr-qwen35-4b/human_polish/best
+```
 
 ```sh
 uv run --locked python main.py page.jpg
@@ -47,7 +53,7 @@ uv run --locked python main.py page.jpg --reader trocr
 uv run --locked python main.py page.jpg --reader qwen
 ```
 
-The first command runs detection alone. TrOCR M is the lightweight demo reader. Qwen is the frozen evaluation reader. Each run writes a page image, overlay and ordered JSON to `outputs/<image stem>/`. Readers transcribe handwriting only. Qwen requires substantially more memory than TrOCR.
+The first command runs detection alone. TrOCR M is the lightweight demo reader. Qwen is the frozen evaluation reader. Each run writes a page image, overlay and ordered JSON to `outputs/<image stem>/`. Readers transcribe handwriting only. Qwen requires substantially more memory than TrOCR. The demo omits the separate Qwen3.5-9B reader used on Kaggle.
 
 ### Detector comparison
 
@@ -62,14 +68,14 @@ The exporter caches raw predictions and ordered boxes in `.cache/final/<split>/`
 
 ## Contribution statement
 
-- **Oleh Hutsuliak:** data audit, reviewed silver pool, detector benchmarks and fine-tuning, detector evaluation, demo and visualization.
-- **Oleksandr Stadnik:** TrOCR and self-training experiments, cloud training of RF-DETR Large and the high-resolution detectors, detector diagnostics, VLM training, final recognition evaluation.
+- **Oleh Hutsuliak:** data audit, silver pool preparation and review, detector benchmarks and local fine-tuning, detector evaluation, demo, poster and slides.
+- **Oleksandr Stadnik:** TrOCR and self-training experiments, cloud training of RF-DETR Large and the high-resolution detectors, detector diagnostics, VLM training, recognition evaluation.
 - **Shared:** split design, pipeline integration, analysis, writing and presentation.
 - **Agreement:** both members agreed to these roles and shared responsibilities.
 
 ## AI usage
 
-- **Codex** assisted with silver page screening and transcript spot checks, detector and demo code, detector evaluation, public benchmark research, documentation and figures.
+- **Codex** assisted with detector and demo code, training checks, evaluation, benchmark research, documentation. Luna agents reviewed silver page layouts and sampled transcripts. We checked model outputs against the saved results.
 - **Claude** assisted with code for TrOCR, the silver experiments, high-resolution detector training, diagnostics and the final recognition evaluation. It also ran and monitored the cloud training, and drafted result summaries, model cards and the technical report.
 
 We chose the experiments and made the decisions. Checks included split IDs, box overlays, training and checkpoint tests, comparing outputs with annotated crops, recomputing metrics from saved predictions and UCU's published matching rule.

@@ -21,7 +21,7 @@ On the 382 test pages the final system has a character error rate (CER) of **15.
 
 The silver pages went through a [review](../data/silver.md), and 120 of them are replacements. We also screened them for near-duplicates of validation and test pages. They contain no dictations, which turned out to matter. For the formula, table and printed text models we added 567 more silver pages that went through the duplicate screening but not the review.
 
-We made every model choice on validation and fixed the configuration before scoring anything on test.
+We chose the handwriting pipeline on validation and froze it before test scoring. We later ran the separate reader for other text types to complete the Kaggle submissions.
 
 ## Pipeline
 
@@ -45,7 +45,7 @@ We started from TrOCR A, trained on human lines, and continued it in four ways f
 | H | human again, as a control | 11.31% |
 | **M** | human and silver together | **10.46%** |
 
-- **Self-training (C) was worse than A on every source.** The filter kept 8,572 of 14,918 lines, but the model only learned to repeat what it already knew.
+- **Self-training (C) was worse than A on every source.** The filter kept 8,572 of 14,918 lines. Training on these predictions increased line CER from 11.50% to 12.41%.
 - **Silver alone (B) helped on the three sources it contains** and hurt dictation, where CER rose from 7.8% to 11.5%.
 - **Mixing in human lines (M) kept the gains without the loss.** The control H shows that extra training steps explain little of this.
 
@@ -66,7 +66,7 @@ Input size had a much bigger effect. At 640 pixels, thin lines on a large page a
 | --- | ---: | ---: | ---: | ---: | ---: |
 | Page CER, seed 42 | 16.05% | 14.81% | 14.51% | 13.98% | **13.42%** |
 
-We repeated the 1536 run with two more seeds. The average of the three is 13.80%, so 13.42% is slightly lucky. Lowering the cutoff from 0.55 to 0.35 also helped, and padding the crops did not. [Details](../results/cv/rf-hires/README.md)
+We repeated the 1536 run with two more seeds. The average of the three is 13.80%, with seed 42 giving the lowest validation error. Lowering the cutoff from 0.55 to 0.35 also helped, and padding the crops did not. [Details](../results/cv/rf-hires/README.md)
 
 ### 3. Does a vision-language model read better?
 
@@ -90,8 +90,8 @@ We also trained Qwen3.5-9B and Qwen3-VL-8B on formulas, tables, printed text and
 | 1536 + TrOCR M | 17.84% [15.9-19.8] | 16.34% | **12.15%** | 22.61% | 29.61% |
 | **1536 + Qwen** | **15.78%** [13.9-17.8] | **14.43%** | 12.28% | **18.36%** | **23.45%** |
 
-- The final system makes 8.3 points fewer errors than the first one (95% interval 7.1-9.7). That is about a third fewer character errors.
-- With the same boxes, Qwen beats TrOCR M by 2.1 points (1.5-2.7). On dictation they are about equal.
+- The final system reduced page CER by 8.29 percentage points (95% interval 7.07-9.70), or 34.44% fewer character errors.
+- With the same boxes, Qwen beats TrOCR M by 2.05 percentage points (1.45-2.70). On dictation they are about equal.
 - The first row uses score cutoff 0.55 and the other two 0.35. Between the first two rows the detector, cutoff and recognizer all change, so we cannot say how much each one added.
 
 On the 6,612 annotated lines, Qwen has CER 9.11% and WER 21.11%, against 12.73% and 35.38% for TrOCR A.
@@ -101,7 +101,7 @@ On the 6,612 annotated lines, Qwen has CER 9.11% and WER 21.11%, against 12.73% 
 | Small 640 | 0.4914 | 0.6672 | 0.8658 | 85.83% | 937 | 501 |
 | Small 1536 | 0.4914 | 0.6988 | 0.8855 | 89.28% | 709 | 749 |
 
-Both detectors have the same mAP, yet the larger input finds 228 more lines. It also returns 248 more extra ones.
+The two mAP scores agree to four decimal places. At the chosen cutoffs the 1536 detector matched 228 more lines and returned 248 more unmatched predictions.
 
 ### Kaggle score
 
@@ -141,9 +141,8 @@ These come from different machines, so they should not be added up or compared d
 ## What changed from the proposal
 
 - **The answer is negative.** Filtered self-training did not help, and the final reader does not use it.
-- **The filter was simpler.** We used confidence and basic text checks, with no consistency check or lower weight for automatic labels.
 - **Added:** high-resolution detection, the Qwen models and run M.
-- **Not done:** skew and blur augmentation, and retraining on all 1,330 human pages.
+- **Not done:** retraining on all 1,330 human pages.
 
 ## Reproducing the results
 
