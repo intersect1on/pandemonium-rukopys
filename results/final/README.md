@@ -42,11 +42,30 @@ Source columns are CER. The paired difference in CER is -0.0362 (95% interval -0
 
 AP uses raw predictions at IoU 0.50–0.95. Type macro-F1 and coverage use one-to-one matches at IoU ≥ 0.50 after class-wise NMS at 0.50 and the stated cutoffs. The 1536 detector matched 228 more of the 6,612 eligible handwriting lines but produced 248 more unmatched handwriting predictions. Timing covers detection on an Apple M3 Pro (MPS).
 
+## Recognition time
+
+| Reader | Boxes | Hardware | Seconds/page | Lines/second |
+| --- | --- | --- | ---: | ---: |
+| TrOCR A | 640 | RTX 5060 Laptop, 8 GB | 2.3 | 7.2 |
+| TrOCR M | 1536 | RTX 5060 Laptop, 8 GB | 2.2 | 7.8 |
+| Qwen3.5-4B | 1536 | RTX 4090, 24 GB | 1.8 | 9.8 |
+
+Measured over all 382 test pages, without detection. TrOCR uses beam 4, one page at a time in batches of 16, and its time includes loading the model and cutting crops. Qwen uses greedy decoding in batches of 32 lines across pages, with the model loaded and crops cut beforehand. The readers ran on different GPUs, so these times do not show which one is faster.
+
 ## Public benchmarks
 
 On all 8,616 reference regions, we reproduced the [UCU detection metric](https://huggingface.co/UkrainianCatholicUniversity/rukopys-eval/blob/0834890c9e6113dd7cb0c0e27432a9c19a2b9d18/kaggle_metric.py#L572) locally. It matches boxes greedily by descending IoU ≥ 0.50 regardless of class and pools counts across pages (column `ucu_detection_F1`). Our frozen 640 and 1536 detectors scored **0.8699 and 0.8722 F1**. [UCU community results](https://huggingface.co/datasets/UkrainianCatholicUniversity/rukopys-leaderboard-results/tree/0fc87aa074d2213bb53d924ece75deac2605bc7a/community/detection) on the same v3.0 split report 0.9135 for DocLayout-YOLOv10, 0.8786 for D-FINE Egret-X and 0.7565 for RT-DETRv2 Heron-101. Each detector uses its own cutoff.
 
-[Handwritten to Data](https://www.kaggle.com/competitions/handwritten-to-data/overview) had 198 teams. [KavunLM won with 0.92320](https://www.kaggle.com/competitions/handwritten-to-data/leaderboard) on a composite of detection, classification and region and page transcription. Our handwriting-only CER cannot establish a competition rank.
+[Handwritten to Data](https://www.kaggle.com/competitions/handwritten-to-data/overview) had 198 teams. [KavunLM won with 0.92320](https://www.kaggle.com/competitions/handwritten-to-data/leaderboard) on a composite of detection, classification and region and page transcription. We made two late submissions after the competition had ended, so they have no official rank.
+
+| Handwriting reader | Other text | Kaggle score | Detection F1 | Type accuracy | Region CER | Page CER |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| TrOCR M | Qwen3.5-9B | 0.85682 | 0.8722 | 0.9645 | 11.00% | 17.84% |
+| **Qwen3.5-4B** | Qwen3.5-9B | **0.87008** | 0.8722 | 0.9645 | 9.52% | 16.08% |
+
+Both use the 1536 detector, and Qwen3.5-9B reads printed text, formulas, tables and annotations. The last four columns come from running the [official metric](https://huggingface.co/UkrainianCatholicUniversity/rukopys-eval/blob/0834890c9e6113dd7cb0c0e27432a9c19a2b9d18/kaggle_metric.py) on the same files, and its total matches Kaggle's. This page CER covers all text types, averages over pages and normalises text differently, so it is not the same as the handwritten page CER above. We chose Qwen3.5-9B on [validation](../vlm/README.md), but ran it on test after the handwriting results were known.
+
+[Submission with Qwen3.5-4B](submission_qwen.csv) · [Submission with TrOCR M](submission_trocr_m.csv)
 
 ## Notes
 
