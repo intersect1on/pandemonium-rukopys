@@ -1,0 +1,10 @@
+{
+  "qwen_val_page_cer": 0.10669681786606364,
+  "trocr_m_val_page_cer": 0.1342,
+  "selected": "qwen",
+  "detector": "models/rf-hires/rf-small-1536-seed42/best",
+  "threshold": 0.35,
+  "nms_iou": 0.5,
+  "batch_size": 32,
+  "gpu": "NVIDIA GeForce RTX 4090"
+}
