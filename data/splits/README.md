@@ -7,5 +7,6 @@
 - Train dictation pages all copy the same 2024 dictation text, so validation dictation is partly memorisable. Report results per source.
 - This manifest uses the v2.2 human annotations. Use v3.0 for official test after model selection and for silver. [Dataset setup](../README.md)
 - `silver_pool.csv` lists the v3.0 page IDs selected for the shared training pool. [Pool record](../silver.md)
+- `vlm_extra_silver.csv` adds 567 screened v3.0 pages for the non-handwriting VLMs only (328 for tables and 239 for printed text). These are separate from the reviewed pool.
 
-The file is written by `notebooks/01_htr_pilot.ipynb`. The CV baseline reuses this exact file; `results/cv/baseline.json` records its SHA-256. It remains provisional with the grouping limitations above.
+`train_val.csv` was written by `notebooks/01_htr_pilot.ipynb`. The CV baseline reuses this exact file; `results/cv/baseline.json` records its SHA-256. The grouping limitations above still apply.

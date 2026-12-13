@@ -1,1 +1,14 @@
-Pillow==12.3.0
+accelerate==1.16.0
+huggingface-hub==2.2.0
+ipykernel==7.4.0
+jiwer==4.0.0
+matplotlib==3.11.2
+pandas==3.0.6
+peft==0.22.0
+pillow==13.0.0
+pycocotools==2.0.11
+scipy==1.18.1
+torch==2.14.1
+torchvision==0.29.1
+transformers==5.20.2
+ultralytics==8.4.183
