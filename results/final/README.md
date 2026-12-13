@@ -18,7 +18,16 @@ Paired differences on the same pages:
 | 1536 + TrOCR M vs 640 + TrOCR A | -0.0624 | -0.0743 to -0.0518 | 277 / 96 / 9 |
 | 1536 + Qwen vs 1536 + TrOCR M | -0.0205 | -0.0270 to -0.0145 | 239 / 112 / 31 |
 
-On annotated test lines (6,612 lines, no detector), Qwen has CER 0.0911 [0.080-0.104] and WER 0.2111.
+## Annotated lines
+
+The same test set without the detector: 6,612 lines cropped from the human boxes.
+
+| Reader | CER | WER | Archive | Dictation | School | University |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| TrOCR A | 0.1273 [0.115-0.142] | 0.3538 | 0.1319 | 0.0800 | 0.1939 | 0.2014 |
+| **Qwen3.5-4B** | **0.0911** [0.080-0.104] | **0.2111** | **0.0793** | **0.0725** | **0.1400** | **0.1109** |
+
+Source columns are CER. The paired difference in CER is -0.0362 (95% interval -0.0434 to -0.0293).
 
 ## Notes
 

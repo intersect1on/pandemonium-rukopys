@@ -2,7 +2,8 @@
 
     prepare  local: write the list of crops to read for each job into data/final_eval/
     qwen     GPU server: sanity check, validation pages, then (only if Qwen beats TrOCR M) the test set
-    trocr    local, after the configuration is frozen: 640 + TrOCR A and 1536 + TrOCR M on the test pages
+    trocr    local, after the configuration is frozen: 640 + TrOCR A and 1536 + TrOCR M on the test pages,
+             and TrOCR A on the annotated test lines
     score    local: CER from the saved predictions
 
 Test boxes come from the shared export (data/final_eval/test_boxes_*.json), so every system reads the same files.
@@ -10,6 +11,7 @@ Test boxes come from the shared export (data/final_eval/test_boxes_*.json), so e
 Predictions are appended to results/final/<job>.jsonl after every batch, so an interrupted run continues where it stopped.
 """
 import argparse
+import io
 import json
 import math
 import os
@@ -26,7 +28,7 @@ import pandas as pd
 import torch
 from PIL import Image
 
-from htr import cer_interval, clean_text, is_htr_line, load_pages, split_root
+from htr import cer_interval, clean_text, is_htr_line, load_pages, split_root, wer
 from pipeline import detect, page_errors, reference_lines
 from vlm import char_edit_errors, load_vlm, normalize_prediction, predict_crops, resize_crop
 
@@ -42,6 +44,10 @@ SYSTEMS = {
     '640 + TrOCR A': ('test_pages_640', 'test_pages_640_trocr_a', ROOT / 'models/trocr-uk-baseline'),
     '1536 + TrOCR M': ('test_pages', 'test_pages_trocr_m', ROOT / 'models/trocr-uk-silver-human-M'),
     '1536 + Qwen': ('test_pages', 'test_pages', None),
+}
+LINES = {  # annotated test lines, no detector
+    'Qwen': ('test_lines', 'test_lines', None),
+    'TrOCR A': ('test_lines', 'test_lines_trocr_a', ROOT / 'models/trocr-uk-baseline'),
 }
 CHUNK_PAGES = 96  # pages are shuffled, so a cut-short run still covers a random sample of whole pages
 
@@ -248,31 +254,42 @@ def qwen(args):
 
 # ---------------------------------------------------------------- trocr (local)
 
+def trocr_crop(page, box, kind):
+    if kind == 'line':  # as in cv.prepare_gt_crops
+        crop = page.convert('RGB').crop(box)
+        crop.thumbnail((1024, 1024))
+        jpg = io.BytesIO()
+        crop.save(jpg, format='JPEG', quality=95)
+        return Image.open(jpg).convert('RGB')
+    x1, y1, x2, y2 = box
+    crop = page.crop((math.floor(x1), math.floor(y1), math.ceil(x2), math.ceil(y2))).convert('RGB')
+    crop.thumbnail((1024, 1024))
+    return crop
+
+
 def trocr():
-    """Baselines on the test pages, with the crops and decoding used for TrOCR on validation."""
+    """Baselines on test, with the crops and decoding used for TrOCR on validation."""
     from pipeline import recognize
     from transformers import TrOCRProcessor, VisionEncoderDecoderModel
     if not (OUT / 'decision.json').is_file():
         raise SystemExit('The reader is not frozen yet (results/final/decision.json is missing)')
-    for system, (job_name, output, checkpoint) in SYSTEMS.items():
+    for system, (job_name, output, checkpoint) in (SYSTEMS | LINES).items():
         if checkpoint is None:
             continue
         job, done, by_file = read_job(job_name), read_predictions(output), {}
         for c in job['crops']:
             if c['id'] not in done:
                 by_file.setdefault(c['file'], []).append(c)
+        if not by_file:
+            continue
         model = VisionEncoderDecoderModel.from_pretrained(checkpoint).to('cuda')
         processor = TrOCRProcessor.from_pretrained(checkpoint)
         with (OUT / f'{output}.jsonl').open('a', encoding='utf-8') as out:
             out.write('\n')
             for index, (file, crops) in enumerate(by_file.items(), 1):
-                images = []
-                with Image.open(split_root('test') / file) as page:
-                    for c in crops:
-                        x1, y1, x2, y2 = c['box']
-                        crop = page.crop((math.floor(x1), math.floor(y1), math.ceil(x2), math.ceil(y2))).convert('RGB')
-                        crop.thumbnail((1024, 1024))
-                        images.append(crop)
+                with Image.open(split_root(job['split']) / file) as page:
+                    page = page.convert('RGB')
+                    images = [trocr_crop(page, c['box'], job['kind']) for c in crops]
                 for c, text in zip(crops, recognize(model, processor, images, **TROCR_DECODING)):
                     out.write(json.dumps(dict(id=c['id'], text=text), ensure_ascii=False) + '\n')
                 out.flush()
@@ -299,18 +316,21 @@ def score():
             rows.append(dict(page_id=Path(f).stem, source=records[f]['source'], chars=len(ref),
                              char_errors=page_errors(ref, hyp[f]), reference=ref, hypothesis=hyp[f]))
         report[name] = summarize(pd.DataFrame(rows), OUT / f'{output}.csv')
-    job, texts = read_job('test_lines'), read_predictions('test_lines')
-    if all(c['id'] in texts for c in job['crops']):
-        from htr import wer
-        records = {Path(p['file_name']).stem: p for p in load_pages('test')}
+    records = {Path(p['file_name']).stem: p for p in load_pages('test')}
+    for job_name, output, _ in LINES.values():
+        job, texts = read_job(job_name), read_predictions(output)
+        if any(c['id'] not in texts for c in job['crops']):
+            print(f'{output}: incomplete, not scored')
+            continue
         rows = []
         for c in job['crops']:
             stem, region = c['id'].rsplit('_', 1)
-            ref, hyp = clean_text(records[stem]['regions'][int(region)]['text']), texts[c['id']]
+            ref = clean_text(records[stem]['regions'][int(region)]['text'])
+            hyp = normalize_prediction(texts[c['id']], 'handwritten')
             rows.append(dict(page_id=stem, region=int(region), source=records[stem]['source'], chars=len(ref),
                              char_errors=char_edit_errors(ref, hyp), reference=ref, hypothesis=hyp))
         frame = pd.DataFrame(rows)
-        report['test_lines'] = summarize(frame, OUT / 'test_lines.csv') | dict(wer=wer(frame.reference.tolist(), frame.hypothesis.tolist()))
+        report[output] = summarize(frame, OUT / f'{output}.csv') | dict(wer=wer(frame.reference.tolist(), frame.hypothesis.tolist()))
     (OUT / 'metrics.json').write_text(json.dumps(report, indent=2, ensure_ascii=False))
     print(json.dumps(report, indent=2))
 
